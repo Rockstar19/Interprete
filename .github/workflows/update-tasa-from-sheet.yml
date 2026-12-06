@@ -2,7 +2,7 @@ name: Actualizar tasa desde Google Sheet
 
 on:
   schedule:
-    - cron: '0 */2 * * *' # Cada 2 horas UTC (00:00, 02:00, ... en Bolivia).
+    - cron: '27 */2 * * *' # Cada 2 horas UTC (00:00, 02:00, ... en Bolivia).
   workflow_dispatch:
   
 permissions:
