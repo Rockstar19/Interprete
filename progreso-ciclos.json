@@ -1,6 +1,6 @@
 {
-  "ciclo": 25,
-  "mes": 12,
+  "ciclo": 26,
+  "mes": 13,
   "metaModo": "ciclo",
   "metaMonto": 1100,
   "metaTipo": "netoBOB",
@@ -915,6 +915,106 @@
       }
     ],
     "25": [
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      },
+      {
+        "tipo": "auto",
+        "min": 0,
+        "real": 0,
+        "surge": "no",
+        "surgeMin": 0
+      }
+    ],
+    "26": [
       {
         "tipo": "auto",
         "min": 0,
