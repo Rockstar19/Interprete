@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7. Programas por Estado — Lady Scripts</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body class="topic-theme-7" data-root="../" data-lang="both">
+  
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Menú de escenarios">☰ Escenarios</button>
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">LS</span>
+        <span>Lady Scripts</span>
+      </a>
+      <span class="breadcrumb-sep">/</span><span class="topbar-topic-title">7. Programas por Estado</span>
+    </div>
+    <div class="topbar-controls">
+      <button class="search-trigger" type="button" data-open-search>
+        <span class="search-trigger-left"><span>🔎</span><span class="search-trigger-label">Buscar guion...</span></span>
+        <span class="kbd">/</span>
+      </button>
+      
+      <div class="seg-group" role="group" aria-label="Idioma visible">
+        <button class="seg-btn active" type="button" data-set-lang="both">ES + EN</button>
+        <button class="seg-btn" type="button" data-set-lang="es">ES</button>
+        <button class="seg-btn" type="button" data-set-lang="en">EN</button>
+      </div>
+      <button class="icon-btn" id="font-minus" type="button" title="Reducir tamaño de texto">A−</button>
+      <button class="icon-btn" id="font-plus" type="button" title="Aumentar tamaño de texto">A+</button>
+      <button class="icon-btn" id="theme-toggle" type="button">☾ Oscuro</button>
+    </div>
+  </header>
+
+  <nav class="topic-strip" aria-label="Temas de la biblioteca">
+  <a class="topic-pill " href="../index.html"><span class="topic-pill-num">⌂</span>Inicio</a>
+  <a class="topic-pill topic-theme-1 " href="../temas/01-herramientas-protocolos.html"><span class="topic-pill-num">1</span>Protocolos y Herramientas</a>
+  <a class="topic-pill topic-theme-2 " href="../temas/02-banca-credito-cobranza.html"><span class="topic-pill-num">2</span>Banca, Crédito y Cobranza</a>
+  <a class="topic-pill topic-theme-3 " href="../temas/03-telecom-tecnologia-vehiculos.html"><span class="topic-pill-num">3</span>Telecom, Tech y Vehículos</a>
+  <a class="topic-pill topic-theme-4 " href="../temas/04-seguros-medicos-salud.html"><span class="topic-pill-num">4</span>Seguros Médicos y Salud</a>
+  <a class="topic-pill topic-theme-5 " href="../temas/05-seguros-auto-declaraciones.html"><span class="topic-pill-num">5</span>Seguros de Auto y Statements</a>
+  <a class="topic-pill topic-theme-6 " href="../temas/06-asistencia-social-educacion.html"><span class="topic-pill-num">6</span>Asistencia Social y Educación</a>
+  <a class="topic-pill topic-theme-7 active" href="../temas/07-programas-por-estado.html"><span class="topic-pill-num">7</span>Programas por Estado</a>
+  <a class="topic-pill topic-theme-8 " href="../temas/08-legal-policial-correccional.html"><span class="topic-pill-num">8</span>Legal, 911 y Correccional</a>
+</nav>
+
+  <div class="page-shell">
+    <aside class="sidebar" id="topic-sidebar" aria-label="Escenarios del tema">
+      <div class="sidebar-heading">
+        <span>Escenarios (19)</span>
+        <a href="../index.html" style="font-size:0.74rem;text-transform:none;letter-spacing:0;">← Inicio</a>
+      </div>
+      <input id="sidebar-filter" class="sidebar-filter" type="search" placeholder="Filtrar en este tema..." autocomplete="off">
+      <ul class="sidebar-nav">
+        <li class="sidebar-group-title">7.1 California</li><li><a class="sidebar-link" href="#ca-wellcare-enlaces">California — WellCare (Voice Message / DME) y Enlaces Lifeline, CalWORKs, CalFresh</a></li><li><a class="sidebar-link" href="#ca-covered-terminos">Covered California — Términos y Condiciones (Reportar cambios 10 / 30 días)</a></li><li><a class="sidebar-link" href="#ca-covered-perjurio-renovacion">Covered California / Medi-Cal — Declaración Bajo Pena de Perjurio (Renovación)</a></li><li><a class="sidebar-link" href="#ca-medical-sf">MEDI-CAL San Francisco — Declaración Bajo Pena de Perjurio (Multas $25k / $250k)</a></li><li class="sidebar-group-title">7.2 New York</li><li><a class="sidebar-link" href="#ny-enlaces">New York — Enlaces NYC (311, ID NYC, Parking, Towed, EBT, NYIAP, NY State of Health)</a></li><li><a class="sidebar-link" href="#ny-assister-broker">NY State Health — Assigning Assister / Broker (Maximus NY Hix)</a></li><li><a class="sidebar-link" href="#ny-authorized-rep">NY State Health — Authorized Representative (Permanent)</a></li><li><a class="sidebar-link" href="#ny-hra-entrevista">NY HRA / DHS — Documentos Requeridos y Entrevista Completa SNAP / Asistencia</a></li><li><a class="sidebar-link" href="#ny-scrie">NYC SCRIE — Exención de Aumentos de Alquiler para Personas Mayores (62+)</a></li><li class="sidebar-group-title">7.3 Nebraska (DCF - Department of Health &amp; Human Services)</li><li><a class="sidebar-link" href="#nebraska-dcf-reporte">Nebraska DCF — Requerimientos de Reporte (165% FPL, Lotería $4,250, &lt;20h)</a></li><li><a class="sidebar-link" href="#nebraska-dcf-derechos">Nebraska DCF — Derechos y Responsabilidades</a></li><li class="sidebar-group-title">7.4 Florida (DCF North Florida Customer Call Center)</li><li><a class="sidebar-link" href="#florida-dcf-ayuda">Florida DCF — Líneas de Ayuda (Violencia Doméstica y Línea HOPE)</a></li><li class="sidebar-group-title">7.5 Washington (Washington Health Plan Finder)</li><li><a class="sidebar-link" href="#wa-enlaces-sistema">Washington Health Plan Finder — Enlaces y Aviso del Sistema (Login / Auditoría)</a></li><li><a class="sidebar-link" href="#wa-firma-derechos">Washington Health Plan Finder — Derechos, Consentimiento 5 Años y Firma Telefónica</a></li><li><a class="sidebar-link" href="#wa-terminos-v2">Washington Health — Términos y Condiciones de Uso (Variante 2 Bilingüe)</a></li><li class="sidebar-group-title">7.6 Maryland (Maryland Health Connections)</li><li><a class="sidebar-link" href="#maryland-perjurio">Maryland Health Connections — Pena de Perjurio, 5 Años Impuestos, Votación y Medicaid</a></li><li class="sidebar-group-title">7.7 Illinois (Get Covered Illinois)</li><li><a class="sidebar-link" href="#illinois-autorizacion-agente">Get Covered Illinois — Autorización de Agente / Corredor</a></li><li><a class="sidebar-link" href="#illinois-revocacion">Get Covered Illinois — Revocación de Autorización</a></li><li><a class="sidebar-link" href="#illinois-reasignacion-firma">Get Covered Illinois — Reasignación dentro de la Agencia y Firma Electrónica</a></li>
+      </ul>
+    </aside>
+
+    <main class="topic-main">
+      <div class="topic-banner">
+        <span class="topic-badge">Tema 7 de 8 · 7 secciones · 19 escenarios</span>
+        <h1>Recursos y Programas por Estado (CA, NY, NE, FL, WA, MD, IL)</h1>
+        <p>Guiones estatales completos: California (WellCare, Covered CA, Medi-Cal SF), New York (NYC, NY State Health, Entrevista HRA, SCRIE), Nebraska DCF, Florida DCF, Washington Health Plan Finder, Maryland Health Connections e Illinois Get Covered.</p>
+      </div>
+
+      
+        <section id="sec-7-1">
+          <div class="section-divider">
+            <h2>7.1. California</h2>
+            <span class="sec-tag">4 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="ca-wellcare-enlaces">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Portales y Referencias</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">California — WellCare (Voice Message / DME) y Enlaces Lifeline, CalWORKs, CalFresh</h3>
+                  <p class="scenario-when">Mensaje de voz de WellCare of California (PREVENTIVE / TTY 717) y formularios oficiales de California Lifeline, CalWORKs y CalFresh.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-ca-wellcare-enlaces">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="lang-pane en" style="margin-bottom:14px;">
+          <div class="lang-pane-head">
+            <span class="lang-pill">WellCare of California · Voice Message</span>
+            <button class="copy-mini" type="button" data-copy-target="#t7-ca-wellcare-enlaces-vm">Copiar EN</button>
+          </div>
+          <div class="script-text" id="t7-ca-wellcare-enlaces-vm">
+            <p>Hi this is <span class="var-slot">____</span> from WellCare of California, I have important information to share with you regarding your Prevent health screening, if there&#x27;s any inconvenience please, call us at the number listed at the back of your ID card, Have your member ID number with you. The campaign code is PREVENTIVE TTY dial 717.</p>
+          </div>
+          <div class="note-box"><strong>Nota:</strong> Team DME: Doctor Medical Equipment</div>
+        </div>
+        <div style="font-weight:700;font-size:0.86rem;margin-bottom:8px;color:var(--accent-ink);">Enlaces California (Lifeline, CalWORKs y CalFresh)</div>
+        <div class="links-grid"><div class="link-card"><a class="link-card-title" href="https://www.californialifeline.com/assets/pdf/Spanish/SP_Ren.pdf" target="_blank" rel="noopener noreferrer">California Lifeline — Formulario de renovación en español ↗</a><span class="link-card-url">https://www.californialifeline.com/assets/pdf/Spanish/SP_Ren.pdf</span></div><div class="link-card"><a class="link-card-title" href="https://www.napacounty.gov/3714/Forms-Publications-for-CalWORKs" target="_blank" rel="noopener noreferrer">CalWORKs Forms (Napa County) ↗</a><span class="link-card-url">https://www.napacounty.gov/3714/Forms-Publications-for-CalWORKs</span></div><div class="link-card"><a class="link-card-title" href="https://www.cdss.ca.gov/cdssweb/entres/forms/english/saws_1.pdf" target="_blank" rel="noopener noreferrer">CalWORKs / SAWS 1 — Initial application (English) ↗</a><span class="link-card-url">https://www.cdss.ca.gov/cdssweb/entres/forms/english/saws_1.pdf</span></div><div class="link-card"><a class="link-card-title" href="https://www.cdss.ca.gov/cdssweb/entres/forms/spanish/saws_1_sp.pdf" target="_blank" rel="noopener noreferrer">CalWORKs / SAWS 1 — Initial application (Español) ↗</a><span class="link-card-url">https://www.cdss.ca.gov/cdssweb/entres/forms/spanish/saws_1_sp.pdf</span></div><div class="link-card"><a class="link-card-title" href="https://www.cdss.ca.gov/cdssweb/entres/forms/english/cf37.pdf" target="_blank" rel="noopener noreferrer">CALFRESH RECERTIFICATION INTERVIEW (CF 37) ↗</a><span class="link-card-url">https://www.cdss.ca.gov/cdssweb/entres/forms/english/cf37.pdf</span></div></div>
+              </div>
+            </article>
+            <article class="scenario-card" id="ca-covered-terminos">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Covered California — Términos y Condiciones (Reportar cambios 10 / 30 días)</h3>
+                  <p class="scenario-when">Aviso de responsabilidad de reportar cambios en 10 días (Medi-Cal) o 30 días (Covered California) y certificación de firma.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-ca-covered-terminos">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ca-covered-terminos-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-ca-covered-terminos-es">
+              <p>Usted es responsable de informar cambios en cualquier información en su solicitud. Algunos cambios comunes son: la incorporación o eliminación de miembros de la familia y cambios en el estado migratorio. Si está inscrito en Medical debe informar los cambios dentro de los 10 días. Si está inscrito en Covered California, los cambios deben informarse dentro de los 30 días. ¿Acepta y certifica, bajo pena de perjurio, informar cualquier cambio en la información de esta solicitud a Covered California o a la oficina local de su condado?</p>
+<p>usted certificó que me dio permiso para completar esta solicitud, solo las actualizaciones en su nombre, que le explicamos sus derechos y responsabilidades al ingresar al intercambio, y obtuvo la firma o se le otorgó previamente el derecho a firmar en su nombre.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ca-covered-terminos-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-ca-covered-terminos-en">
+              <p>You are responsible for reporting any change to your policy, some of the changes are moving, adding or removing people from your household, immigration status, If you are enrolled in medical you have 10 days to report any changes, If you are enrolled in cover california you have 30 days to report any changes. You agree under penalty and prejudged</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="ca-covered-perjurio-renovacion">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Covered California / Medi-Cal — Declaración Bajo Pena de Perjurio (Renovación)</h3>
+                  <p class="scenario-when">Declaración formal de renovación en California (Código Penal sección 126, hasta 4 años de cárcel, aviso 10/30 días).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-ca-covered-perjurio-renovacion">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ca-covered-perjurio-renovacion-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-ca-covered-perjurio-renovacion-es">
+              <p>■ Declaro bajo pena de perjurio según las leyes del estado de California que lo que indico a continuación es verdadero y correcto.</p>
+<p>■ Entendí todas las preguntas en este formulario de renovación y di respuestas verdaderas y correctas, hasta donde yo sé. Cuando no sabía la respuesta por mí mismo(a), hice todo lo razonablemente posible para confirmarla con alguien que sí la supiera. He leído, o me han leído, la declaración de privacidad, los derechos y responsabilidades que aparecen en las siguientes páginas.</p>
+<p>■ Sé que si no digo la verdad en este formulario de renovación, puede haber una sanción civil o penal por perjurio, que puede incluir hasta cuatro años de cárcel (véase el Código Penal de California, sección 126). Sé que la información de este formulario se utilizará para decidir si las personas que están solicitando califican para un seguro de salud. El programa Medi-Cal y Covered California mantendrán esta información confidencial, como lo exige la ley federal y estatal de California.</p>
+<p>■ Si algo cambia en este formulario de renovación con respecto a alguna de las personas que están solicitando seguro médico, me comprometo a notificar al programa Medi-Cal o comunicarme con mi oficina del condado dentro de los 10 días siguientes al cambio. Si tengo seguro a través de Covered California, me comprometo a reportar cualquier cambio dentro de los 30 días.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ca-covered-perjurio-renovacion-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-ca-covered-perjurio-renovacion-en">
+              <p>I declare under penalty of perjury under the laws of the state of California that what I say below is true and correct.</p>
+<p>■ I understood all questions on this renewal form and gave true and correct answers as far as I know. Where I did not know the answer myself, I made every reasonable attempt to confirm the answer with someone who did know. I have read or had read to me the privacy statement, rights, and responsibilities on the following pages.</p>
+<p>■ I know that if I do not tell the truth on this renewal form, there may be a civil or criminal penalty for perjury that may include up to four years in jail (See California Penal Code section 126). I know that the information in this renewal form will be used to decide if the people who are applying qualify for health insurance. The Medi-Cal program and Covered California will keep the information private, as required by federal and California law.</p>
+<p>■ If anything changes on this renewal form for any person applying for health insurance, I agree to notify the Medi-Cal program or contact my local county office within 10 days of any change. If I have insurance through Covered California, I agree to report any changes within 30 days.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="ca-medical-sf">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">MEDI-CAL San Francisco — Declaración Bajo Pena de Perjurio (Multas $25k / $250k)</h3>
+                  <p class="scenario-when">Declaración específica de renovación Medi-Cal San Francisco con sanciones penales (4 años) y multas de hasta $25,000 y $250,000.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-ca-medical-sf">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ca-medical-sf-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-ca-medical-sf-es">
+              <p>Declaro, bajo pena de perjurio y conforme a las leyes de los Estados Unidos de América y del estado de California, que la información contenida en este documento es verdadera, correcta y completa.</p>
+<p>Comprendí todas las preguntas de esta renovación y proporcioné respuestas verdaderas y correctas según mi leal saber y entender.</p>
+<p>Cuando no tenía conocimiento personal de alguna respuesta, hice todos los esfuerzos razonables para verificar o confirmar dicha respuesta con alguien que sí tuviera conocimiento personal de ella.</p>
+<p>Sé que, si no digo la verdad en esta renovación, puedo estar sujeto(a) a sanciones civiles o penales por perjurio.</p>
+<p>De conformidad con la Sección 126 del Código Penal de California, el perjurio se castiga con una pena de prisión de hasta cuatro años.</p>
+<p>Puedo recibir una multa de hasta 25,000 dólares si proporciono información falsa en mi renovación por negligencia o haciendo caso omiso deliberadamente de las normas.</p>
+<p>Puedo recibir una multa de hasta 250,000 dólares si, a sabiendas, me baso en mi currículum vitae.</p>
+<p>Sé que toda la información contenida en esta renovación se utilizará para determinar la elegibilidad de cada persona que solicite un seguro médico mediante esta renovación, administrar la continuidad de mi cobertura médica y permitir que mi plan de salud se comunique conmigo.</p>
+<p>Esta información se mantendrá privada conforme a lo exigido por las leyes federales y las leyes del estado de California.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ca-medical-sf-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-ca-medical-sf-en">
+              <p>I declare under penalty of perjury under the laws of the United States of America and the State of California that the information contained in this document is true, correct, and complete.</p>
+<p>I understood all questions on this renewal and gave true and correct answers to the best of my knowledge.</p>
+<p>When I did not personal knowledge of an answer, I made every reasonable attempt to verify or confirm the answer with someone who does have personal knowledge of the answer.</p>
+<p>I know that if I do not tell the truth on this renewal, there may be a civil and/or criminal penalty for perjury.</p>
+<p>Under California Penal Code Section 126, perjury is punishable by imprisonment for up to four years.</p>
+<p>I may be fined up to $25,000 if I negligently or with intentional disregard to the rules provide false information in my renewal.</p>
+<p>I may be fined up to $250,000 if I knowingly rely on my resume.</p>
+<p>I know that all information in this renewal will be used to determine eligibility for every person applying for health insurance on this renewal to manage my ongoing health insurance and to allow my health plan to contact me.</p>
+<p>This information will be kept private as required by federal and California law.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-7-2">
+          <div class="section-divider">
+            <h2>7.2. New York</h2>
+            <span class="sec-tag">5 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="ny-enlaces">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Portales y Referencias</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">New York — Enlaces NYC (311, ID NYC, Parking, Towed, EBT, NYIAP, NY State of Health)</h3>
+                  <p class="scenario-when">Portales frecuentes de la ciudad y estado de Nueva York (servicios municipales, EBT, Medicaid NYIAP y NY State of Health).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-ny-enlaces">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                <div class="links-grid">
+            <div class="link-card">
+              <a class="link-card-title" href="https://portal.311.nyc.gov/" target="_blank" rel="noopener noreferrer">NYC 311 Portal ↗</a>
+              <span class="link-card-url">https://portal.311.nyc.gov/</span>
+              <span class="link-card-note">Servicios e información de NYC 311</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://a069-idnyconlineportal.nyc.gov/IOPWeb/#/appointment/create" target="_blank" rel="noopener noreferrer">ID NYC — Make an Appointment ↗</a>
+              <span class="link-card-url">https://a069-idnyconlineportal.nyc.gov/IOPWeb/#/appointment/create</span>
+              <span class="link-card-note">Agendar cita de identificación ID NYC</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://nycserv.nyc.gov/NYCServWeb/NYCSERVMain" target="_blank" rel="noopener noreferrer">NYC Parking Tickets ↗</a>
+              <span class="link-card-url">https://nycserv.nyc.gov/NYCServWeb/NYCSERVMain</span>
+              <span class="link-card-note">Consulta y pago de multas de estacionamiento</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://nycserv.nyc.gov/NYCServWeb/PVO_Find_Towed_Vehicle.jsp" target="_blank" rel="noopener noreferrer">NYC Find Towed Vehicle ↗</a>
+              <span class="link-card-url">https://nycserv.nyc.gov/NYCServWeb/PVO_Find_Towed_Vehicle.jsp</span>
+              <span class="link-card-note">Localizar vehículo remolcado en NYC</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://oa.ny.gov/workingfamilies/ebt/" target="_blank" rel="noopener noreferrer">NY EBT Card ↗</a>
+              <span class="link-card-url">https://oa.ny.gov/workingfamilies/ebt/</span>
+              <span class="link-card-note">Información de tarjeta EBT en Nueva York</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://www.health.ny.gov" target="_blank" rel="noopener noreferrer">NYIAP — New York Independent Assessor Program (NYS DOH) ↗</a>
+              <span class="link-card-url">https://www.health.ny.gov</span>
+              <span class="link-card-note">Medicaid › redesign › nyiap — Evaluaciones iniciales y reevaluaciones para Personal Care Services</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://info.nystateofhealth.ny.gov/" target="_blank" rel="noopener noreferrer">NY State of Health Contact Center ↗</a>
+              <span class="link-card-url">https://info.nystateofhealth.ny.gov/</span>
+              <span class="link-card-note">Portal informativo NY State of Health</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://www.nyc.gov/site/hra/locations/F-locations.page" target="_blank" rel="noopener noreferrer">HRA / DHS Office — SNAP Locations ↗</a>
+              <span class="link-card-url">https://www.nyc.gov/site/hra/locations/F-locations.page</span>
+              <span class="link-card-note">Ubicaciones de oficinas SNAP de HRA en NYC</span>
+              
+            </div></div>
+              </div>
+            </article>
+            <article class="scenario-card" id="ny-assister-broker">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">NY State Health — Assigning Assister / Broker (Maximus NY Hix)</h3>
+                  <p class="scenario-when">Cuando el titular autoriza asignar un asistente o agente/corredor sin costo en NY State of Health (remueve al anterior).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-ny-assister-broker">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ny-assister-broker-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-ny-assister-broker-es">
+              <p>Una asistente o un agente trabajan sin costo alguno para usted. Una asistente o agente están autorizados a realizar cambios en su cuenta en su nombre.</p>
+<p>Un mensaje será enviado a ellos</p>
+<p>Si ya hay una asistente o agente asignado a su cuenta, este será removido. ¿Autoriza a <span class="var-slot">______</span> como su asistente o agente?</p>
+<p>Asignando una asistente o agente no garantiza la inscripción a la cobertura, para cualquier pregunta adicional, por favor contacte con la persona para más detalles.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ny-assister-broker-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-ny-assister-broker-en">
+              <p>Authorizing an assister or broker works with no cost for you. An Assister or a Broker are allowed to do changes on your account on your behalf.</p>
+<p>A message will be sent to them,</p>
+<p>If there is already a assister or a broker in your account,adding a new one, this will be removed the previous one.</p>
+<p>Do you authorize <span class="var-slot">______</span> as your new assister/broker.?</p>
+<p>Asigning an asister o broker, does not guarantee the enrollment to the coverage, for any further question, please contact the person for more details.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="ny-authorized-rep">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">NY State Health — Authorized Representative (Permanent)</h3>
+                  <p class="scenario-when">Autorización electrónica permanente de representante autorizado (&#x27;Account Holder Agree&#x27;) en New York State of Health.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-ny-authorized-rep">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ny-authorized-rep-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-ny-authorized-rep-es">
+              <p>Si el titular de la cuenta y el representante autorizado leen y están de acuerdo con el acuerdo que aparece a continuación, un representante autorizado puede realizar las siguientes acciones en nombre del titular de la cuenta: firmar y enviar su solicitud, ayudarle con su redeterminación y renovación, solicitar apelaciones y actuar en su nombre en todos los asuntos relacionados con su cobertura de salud estatal.</p>
+<p>La última parte es para el titular de la cuenta. Aquí dice: “Estoy de acuerdo y es mi intención firmar esta autorización haciendo clic en ‘Account Holder Agree’ a continuación y enviándola electrónicamente al New York State of Health. Entiendo que firmar y enviar esta autorización es el equivalente legal de colocar mi firma manuscrita en la autorización presentada. Entiendo y acepto que, al firmar y enviar esta autorización, estoy afirmando que la información contenida en ella es verdadera y que el titular de la cuenta ha aceptado.”</p>
+<p>Permito que esta persona u organización obtenga información oficial sobre mi cuenta y actúe en mi nombre en el asunto mencionado anteriormente. Mi autorización entrará en vigor cuando New York State of Health reciba este formulario completo y permanecerá vigente hasta que yo o mi representante autorizado notifiquemos a New York State of Health que la autorización ha finalizado.</p>
+<p>¿El titular de la cuenta está de acuerdo?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ny-authorized-rep-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-ny-authorized-rep-en">
+              <p>If the account holder and the authorized representative read and agree to the agreement below, an authorized representative can take the following actions on behalf of the account holder. Sign and submit your application, help you with your redetermination and renewal, request appeals, and act on your behalf in all matters within your state of health.</p>
+<p>The last part is for Account Holder. Here it says,</p>
+<p>I agree, and it is my intent to sign this authorization by clicking Account Holder Agree below and by electronically submitting this to the New York State of Health.</p>
+<p>I understand that signing and submitting this authorization is the legal equivalent of having to place my handwritten signature on the submitted authorization.</p>
+<p>I understand and agree that by electronically signing and submitting this authorization, I am affirming to the truth of the information in it that th we see Account Holder agreed.Allow this person or organization to get official information about my account and act for me on the matter stated above.</p>
+<p>My authorization will become effective when New York State of Health receives this completed form, and it will remain in effect until I or my authorized representative notifies New York State of Health that the authorization has ended.</p>
+<p>Is the account holder agreed?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="ny-hra-entrevista">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Entrevistas y Evaluaciones</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">NY HRA / DHS — Documentos Requeridos y Entrevista Completa SNAP / Asistencia</h3>
+                  <p class="scenario-when">Entrevista completa de elegibilidad / recertificación con HRA-DHS de Nueva York (documentos + 31 preguntas bilingües con casillas).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-ny-hra-entrevista">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="note-box" style="margin-top:0;margin-bottom:12px;"><strong>Docs to submit: Proof of Income - pay stubs, job letter (hrs/$ x day/week) | Job letter: not longer working from the date <span class="var-slot">###</span> at __(place)_ | Hardship letter | Money order - pay current month of rent | Permanent resident card | SS card | District Direct MovilApp | Residence letter: rent lease / landlord letter (name of member&#x27;s household, address, $ rent, landlord phone number, date).</strong></div>
+        <div data-checklist-group>
+          <div class="checklist-toolbar">
+            <span data-check-count>0 / 37 completadas</span>
+            <button class="action-btn" type="button" data-check-reset>↺ Reiniciar casillas</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th style="width:36px;">✓</th><th class="col-es">Español</th><th class="col-en">English</th></tr></thead>
+              <tbody><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Cuál es su número de caso, número de seguro social o número de confirmación?</td><td class="col-en">Case/ SSN / confirmation #</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Es este un nuevo caso o recertificación?</td><td class="col-en">New application or recertification</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Cuántas personas hay en el caso?</td><td class="col-en">How many people are in the case?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Es ciudadano norteamericano? ¿Cuál es su estado de inmigración?</td><td class="col-en">Are you a US citizen? What&#x27;s your immigration status?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">Número de teléfono / Dirección</td><td class="col-en">Ph num / Add</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Se encuentra trabajando actualmente? ¿Le pagan de manera semanal o quincenal?</td><td class="col-en">Working? Weekly - biweekly payment.</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">Recibe: SSA, (SSD) discapacidad, compensación de trabajadores, manutención de menores, pensión alimenticia, conyugal, familiares, amigos?</td><td class="col-en">-Receive: SS, disability, workers compensation, child support, alimony</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Tiene cuenta de banco- corriente o de ahorros? ¿Tiene efectivo a la mano?</td><td class="col-en">-Bank acc: Savings or checking account? -Cash on hand?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Cuál es su estado civil?</td><td class="col-en">What is marital status?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Nació en NY? Si. ¿Presentó un certificado de nacimiento? / No: ¿residente permanente? Presentar tarjeta, dígitos USCIS# (9 dig)</td><td class="col-en">Was born NYC? - yes: did you submit a birth certificate / No: permanent resident? Submit card, digit USCIS# (9 dig)</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Recibe prestaciones por discapacidad del Seguro Social?</td><td class="col-en">Receiving SSA - disability benefits</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Recibe prestaciones por desempleo?</td><td class="col-en">Receiving unemployed benefit</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Recibe compensación laboral?</td><td class="col-en">Workers compensation</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Recibe manutención infantil?</td><td class="col-en">Do you receive Child support</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Recibe contribuciones de familiares o amigos para cubrir gastos?</td><td class="col-en">Contribution from family or friends to expenses.</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Recibe pensión alimenticia?</td><td class="col-en">Alimony</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Cuándo empezó a trabajar en ese empleo?</td><td class="col-en">When did you start working that job</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Cuántas horas a la semana?</td><td class="col-en">How many hr per week</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Presentó recibos de pago?</td><td class="col-en">Did you submit paychecks?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Alquila un apartamento o una habitación?</td><td class="col-en">Are you renting an apartment -room?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Cuánto paga de alquiler?</td><td class="col-en">How much do you pay rent?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿El alquiler incluye los servicios (gas, electricidad, agua)?</td><td class="col-en">Does that rent include utilities (gas electricity? water)</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Ha solicitado beneficios fuera de la ciudad de Nueva York?</td><td class="col-en">YES - NO: Did you apply for benefits out of NYC?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Recibió beneficios SNAP este mes o el mes pasado?</td><td class="col-en">YES - NO: Did you receive snap benefits this month? Last month?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Es usted ciudadano de los estados unidos o residente permanente? ¿Cuál es su estatus migratorio?</td><td class="col-en">YES - NO: Are you a US citizen or permanent resident? What is your immigration status?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Ha sido usted o alguien que viva con usted condenado por comprar o vender beneficios del SNAP por un importe combinado igual o superior a 500 dólares después del 22 de septiembre de 1996?</td><td class="col-en">Have you or has anyone living with you been convicted of buying or selling SNAP benefits for a combined amount of $500 or more after September 22, 1996?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Ha sido usted o alguien que viva con usted condenado por canjear beneficios del SNAP por armas de fuego, municiones, explosivos, o drogas después del 22 de septiembre de 1996?</td><td class="col-en">Have you or has anyone living with you been convicted of trading SNAP benefits for firearms, ammunition or explosives, or drugs after September 22, 1996?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Ha cambiado usted o alguien que vive con usted de trabajo o ha renunciado a él, o ha reducido algún tipo de ingreso en los últimos 30 días, incluida la reducción de horas de trabajo o de ingresos?</td><td class="col-en">Have you or has anyone living with you changed or quit jobs or reduced any form of income in the last 30 days including reduced work hours or income?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Alguien ha solicitado, vendido, regalado o transferido dinero en efectivo o bienes en los últimos tres meses para tener derecho a los beneficios del SNAP?</td><td class="col-en">Has anyone applied, sold, given away or transferred cash or property in the last three months to qualify for SNAP?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Ha sido usted o alguien que vive con usted alguna vez descalificado para recibir SNAP debido a fraude o violación intencional del programa?</td><td class="col-en">Have you or has anyone living with you ever been disqualified from receiving SNAP because of fraud or intentional program violation?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Es usted o alguien que viva con usted víctima de trata de personas?</td><td class="col-en">Are you a victim of Human trafficking?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Manutención infantil atrasada?</td><td class="col-en">Child support behind</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Cuida a niños menores de seis años o a una persona discapacitada?</td><td class="col-en">Are you taking care of a kid under 6 or a disabled person?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Está usted o alguien que vive con usted violando la libertad condicional o libertad bajo palabra o huyendo para evitar el procesamiento, la custodia o el encarcelamiento por un delito grave?</td><td class="col-en">Are you or someone living with you violating a condition of probation or parole or fleeing to avoid prosecution, custody or confinement for a felony?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">Dependencia de drogas y alcohol</td><td class="col-en">Drug alcohol dependency</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">Limitación por enfermedad</td><td class="col-en">Illness limitation</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">Discapacidad permanente - ceguera</td><td class="col-en">Permanent disability blind- partition</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="ny-scrie">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">NYC SCRIE — Exención de Aumentos de Alquiler para Personas Mayores (62+)</h3>
+                  <p class="scenario-when">Explicación y requisitos de elegibilidad del programa SCRIE de NYC (https://www.nyc.gov/scrie).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-ny-scrie">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ny-scrie-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-ny-scrie-es">
+              <p>SCRIE (Exención de Aumentos de Alquiler para Personas Mayores)</p>
+<p>SCRIE es un programa de la ciudad de Nueva York que ayuda a personas mayores de 62 años que viven en apartamentos con alquiler regulado. Congela su alquiler y los protege de la mayoría de los aumentos futuros. La ciudad cubre la diferencia entre el alquiler congelado y el legal mediante un crédito fiscal para el propietario.</p>
+<p>Para calificar para SCRIE, usted debe:</p>
+<ul>
+<li>Tener 62 años o más</li>
+<li>Vivir en un apartamento con alquiler regulado (por ejemplo, rent-stabilized o rent-controlled)</li>
+<li>Estar en el contrato de arrendamiento</li>
+<li>Tener un ingreso del hogar de $50,000 dólares o menos</li>
+<li>Pagar más de un tercio de sus ingresos en alquiler</li>
+</ul>
+<p>Puede presentar la solicitud en línea: <a href="https://www.nyc.gov/scrie" target="_blank" rel="noopener noreferrer">https://www.nyc.gov/scrie</a></p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-ny-scrie-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-ny-scrie-en">
+              <p>SCRIE (Senior Citizen Rent Increase Exemption)</p>
+<p>SCRIE is a program in New York City that helps senior citizens (62 or older) living in rent-regulated apartments. It freezes their rent and protects them from most future increases. The city pays the difference between the frozen rent and the legal rent through a tax credit to the landlord.</p>
+<p>To qualify for SCRIE, you must:</p>
+<ul>
+<li>Be 62 years old or older</li>
+<li>Live in a rent-regulated apartment (like rent-stabilized or rent-controlled)</li>
+<li>Be listed on the lease</li>
+<li>Have a household income of $50,000 or less</li>
+<li>Pay more than one-third of your income on rent</li>
+</ul>
+<p>You can apply online at: <a href="https://www.nyc.gov/scrie" target="_blank" rel="noopener noreferrer">https://www.nyc.gov/scrie</a></p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-7-3">
+          <div class="section-divider">
+            <h2>7.3. Nebraska (DCF - Department of Health &amp; Human Services)</h2>
+            <span class="sec-tag">2 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="nebraska-dcf-reporte">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Nebraska DCF — Requerimientos de Reporte (165% FPL, Lotería $4,250, &lt;20h)</h3>
+                  <p class="scenario-when">Lectura obligatoria de umbrales de reporte en Nebraska DHHS/DCF.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-nebraska-dcf-reporte">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-nebraska-dcf-reporte-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-nebraska-dcf-reporte-es">
+              <p>Es su responsabilidad informar cuando los ingresos brutos totales de su hogar superen el 165 % del nivel federal de pobreza.</p>
+<p>Esta cifra se calcula antes de impuestos y deducciones.</p>
+<p>Debe notificarlo en un plazo de 10 días tras finalizar el primer mes en el que sus ingresos superen dicho límite.</p>
+<p>Asimismo, está obligado a informar cuando algún miembro de su hogar reciba ganancias de lotería o juegos de azar superiores a 4.250 dólares en un solo premio, antes de impuestos o retenciones.</p>
+<p>En tal caso, también debe comunicarlo.</p>
+<p>También está obligado a informar cuando sus horas de trabajo o voluntariado desciendan por debajo de las 20 horas semanales o las 80 horas mensuales.</p>
+<p>¿De acuerdo?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-nebraska-dcf-reporte-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-nebraska-dcf-reporte-en">
+              <p>Department health &amp; human services (State Nebraska) — Reporting requirements</p>
+<p>It is your responsibility to report when your household&#x27;s total gross income exceeds 165% of the federal poverty level.</p>
+<p>This figure is calculated before taxes and deductions.</p>
+<p>You must report this within 10 days after the end of the first month in which your income exceeds that limit.</p>
+<p>You are also required to report when any member of your household receives lottery or gambling winnings exceeding $4,250 in a single prize, before taxes or withholdings.</p>
+<p>In such a case, you must also report it.</p>
+<p>You are also required to report when your work or volunteer hours drop below 20 hours per week or 80 hours monthly.</p>
+<p>Understood?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="nebraska-dcf-derechos">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Nebraska DCF — Derechos y Responsabilidades</h3>
+                  <p class="scenario-when">Verificación de derechos, responsabilidades y cooperación con control de calidad en Nebraska DCF.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-nebraska-dcf-derechos">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-nebraska-dcf-derechos-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-nebraska-dcf-derechos-es">
+              <p>Durante esta solicitud, se le proporcionó información sobre sus derechos y responsabilidades, los cuales incluyen proporcionar información completa y precisa sobre su hogar, reportar cualquier cambio de manera oportuna, cooperar con los procesos de revisión de control de calidad y comprender el tiempo que le tomará al Departamento procesar la solicitud.</p>
+<p>¿Ha leído y revisado estos derechos y responsabilidades?</p>
+<p>¿Tiene alguna pregunta sobre sus derechos y responsabilidades?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-nebraska-dcf-derechos-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-nebraska-dcf-derechos-en">
+              <p>Rights and responsibilities</p>
+<p>During this application process, you were provided with information about your rights and responsibilities, which include providing complete and accurate information about your home, promptly reporting any changes, cooperating with quality control review processes, and understanding the time it will take the Department to process your application.</p>
+<p>Have you read and reviewed these rights and responsibilities?</p>
+<p>Do you have any questions about your rights and responsibilities?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-7-4">
+          <div class="section-divider">
+            <h2>7.4. Florida (DCF North Florida Customer Call Center)</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="florida-dcf-ayuda">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Legal y Emergencias</span>
+                    <span class="phone-badge">📞 1-800-500-1119 / 1-850-300-HOPE</span>
+                  </div>
+                  <h3 class="scenario-title">Florida DCF — Líneas de Ayuda (Violencia Doméstica y Línea HOPE)</h3>
+                  <p class="scenario-when">Aviso de recursos de apoyo para residentes de Florida víctimas de violencia doméstica, acoso o agresión sexual.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-florida-dcf-ayuda">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-florida-dcf-ayuda-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-florida-dcf-ayuda-es">
+              <p>Sabía que existen recursos disponibles para los residentes de Florida que son víctimas de acoso sexual, sobrevivientes de violencia doméstica, agresión sexual o acoso.</p>
+<p>También hay otras líneas de ayuda disponibles.</p>
+<p>Por ejemplo, puede llamar a la línea de ayuda para violencia doméstica al: 1-800-500-1119</p>
+<p>Y también puede comunicarse con la línea HOPE al: 1-850-300-HOPE.</p>
+<p>¿Quisiera que repita los últimos números proporcionados?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-florida-dcf-ayuda-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-florida-dcf-ayuda-en">
+              <p>Did you know that there are resources are available for Florida residents who are victims of sexual harassment, survivors of domestic violence, sexual assault, or stalking.</p>
+<p>There are also other helplines available. For example, you can call the Domestic Violence Helpline at: 1-800-500-1119</p>
+<p>And you can also contact the HOPE helpline at: 1-850-300-HOPE</p>
+<p>Would you like me to repeat the last numbers provided?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-7-5">
+          <div class="section-divider">
+            <h2>7.5. Washington (Washington Health Plan Finder)</h2>
+            <span class="sec-tag">3 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="wa-enlaces-sistema">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Washington Health Plan Finder — Enlaces y Aviso del Sistema (Login / Auditoría)</h3>
+                  <p class="scenario-when">Acceso al portal Washington Health Plan Finder y aviso de auditoría gubernamental al iniciar sesión.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-wa-enlaces-sistema">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="links-grid" style="margin-bottom:14px;"><div class="link-card"><a class="link-card-title" href="https://www.wahealthplanfinder.org/us/es/home-page.html" target="_blank" rel="noopener noreferrer">Washington Health Plan Finder — Inicio (ES) ↗</a><span class="link-card-url">https://www.wahealthplanfinder.org/us/es/home-page.html</span></div><div class="link-card"><a class="link-card-title" href="https://www.wahbexchange.org/content/dam/wahbe/2015/10/HBE_161026_Spanish_Nondiscrimination_Notice.pdf" target="_blank" rel="noopener noreferrer">Link Disclosure No Discriminación (PDF ES) ↗</a><span class="link-card-url">https://www.wahbexchange.org/content/dam/wahbe/2015/10/HBE_161026_Spanish_Nondiscrimination_Notice.pdf</span></div><div class="link-card"><a class="link-card-title" href="https://www.wahealthplanfinder.org/HBEWeb/Annon_ValidateCreateAccount.action" target="_blank" rel="noopener noreferrer">Crear una cuenta nueva (WA Health Plan Finder) ↗</a><span class="link-card-url">https://www.wahealthplanfinder.org/HBEWeb/Annon_ValidateCreateAccount.action</span></div></div>
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Aviso del sistema</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-wa-enlaces-sistema-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-wa-enlaces-sistema-es">
+              <p>Este sistema puede contener información gubernamental. La información que usted proporcione solamente se usa para determinar si es elegible para una cobertura. Al iniciar sesión, usted consiente a que sus acciones sean auditadas para detectar potenciales fraudes y usos ilícitos. El uso no autorizado está sujeto a sanciones.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · System Notice</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-wa-enlaces-sistema-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-wa-enlaces-sistema-en">
+              <p>This system may contain government information. The information you provide is only used to find out if you qualify for coverage. By logging in, you consent to your actions being audited to detect potential fraud and misuse. Unauthorized use is subject to penalties.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="wa-firma-derechos">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Washington Health Plan Finder — Derechos, Consentimiento 5 Años y Firma Telefónica</h3>
+                  <p class="scenario-when">Al marcar las casillas de términos, autorizar verificación fiscal por 5 años y completar la firma electrónica/telefónica.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-wa-firma-derechos">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane es" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">Rights and responsibilities &amp; Firma electrónica/telefónica (ES) · ES · Español</span>
+                <button class="copy-mini" type="button" data-copy-target="#t7-wa-firma-derechos-b1">Copiar</button>
+              </div>
+              <div class="script-text" id="t7-wa-firma-derechos-b1"><p>Al firmar esta solicitud electrónicamente certifico bajo pena de perjurio que mis respuestas son correctas y completas a mi leal saber y entender.</p>
+<p>He leído los derechos y responsabilidades, que son: Mantendremos su información personal privada, pero podríamos compartir algunos hechos con otras agencias estatales y federales con propósitos de verificación e inscripción.</p>
+<p>Al usar Washington health plan finder usted está de acuerdo en apegarse a estas leyes pues pueden aplicar a usuarios de este sitio web y la cobertura obtenida bajo este.</p>
+<p>¿Puedo darle clic a la caja que dice que leyó términos y condiciones?</p>
+<p>Al dar clic a esta caja, autorizo que Washington health plan finder verifique electrónicamente mi información de devolución de impuestos durante mi proceso de renovación anual por al menos 5 años, entiendo que soy capaz de cambiar mi consentimiento en cualquier momento. Yo permito que mi crédito fiscal y ahorros, si son aplicables, se tomen en cuenta en mi renovación anual sin tomar mayor acción. Washington health plan finder no usa esta información para verificar su estatus migratorio.</p>
+<p>Yo estoy firmando electrónicamente mi solicitud.</p>
+<p>¿Puedo darle clic a la caja por usted?</p>
+<p>Y ahora, vamos a prepararnos para la firma telefónica.</p>
+<p>Entonces, necesito verificar que estoy hablando con <span class="var-slot">“N”</span> y usted da su permiso para firmar y enviar esta solicitud en su representación ¿es correcto?</p></div>
+            </div>
+
+            <div class="lang-pane es" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">Términos y condiciones de uso — Variante 1 (ES) · ES · Español</span>
+                <button class="copy-mini" type="button" data-copy-target="#t7-wa-firma-derechos-b2">Copiar</button>
+              </div>
+              <div class="script-text" id="t7-wa-firma-derechos-b2"><p>El sistema puede contener información gubernamental, la información que usted brinde solo será usada para averiguar si usted califica por cobertura. Al iniciar sesión, sus acciones serán mandadas y revisadas para detectar potencial fraude y mal uso. Un uso no autorizado está sujeto a penalidades.</p>
+<p>Las siguientes aplican al uso del sitio web de Washington health plan Finder. Cualquier uso no autorizado está prohibido, debe usar el sitio web solo con propósitos legales y es responsable de todo el contenido que transmita.</p>
+<p>¿Indica que entiende y acepta los términos, condiciones y riesgos relacionados con su uso?</p>
+<p>¿Está de acuerdo en que revisará los términos y condiciones de uso de forma periódica?</p>
+<p>¿Le doy clic a la caja que dice “sí”, que he leído y acepto los términos y condiciones de uso de Washington Health plan Finder?</p></div>
+            </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="wa-terminos-v2">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Washington Health — Términos y Condiciones de Uso (Variante 2 Bilingüe)</h3>
+                  <p class="scenario-when">Lectura completa bilingüe de términos de uso y auditoría del sitio web Washington Healthplanfinder.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-wa-terminos-v2">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-wa-terminos-v2-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-wa-terminos-v2-es">
+              <p>Este sistema puede contener información gubernamental; la información que usted proporcione se utilizará únicamente para determinar si reúne los requisitos para obtener cobertura. Al iniciar sesión, usted acepta que sus acciones sean objeto de auditoría con el fin de detectar posibles fraudes o usos indebidos; el uso no autorizado está sujeto a sanciones.</p>
+<p>Lo siguiente se aplica al uso del sitio web «Washington Healthplanfinder»: cualquier uso no autorizado está prohibido. Usted solo puede utilizar el sitio web para fines lícitos y es responsable de todo el contenido que transmita.</p>
+<p>Al utilizar el sitio web, usted manifiesta que comprende y acepta los términos, condiciones y riesgos relacionados con su uso; asimismo, acepta revisar dichos términos y condiciones periódicamente.</p>
+<p>¿Está de acuerdo?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-wa-terminos-v2-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-wa-terminos-v2-en">
+              <p>This system may contain government information, that information you provide is only used to find out if you qualify for coverage. By logging in you consent to your actions being audited to detect potential fraud and misuse and unauthorized use is subject to penalty.</p>
+<p>The following applies to the use of the Washington Health plan finder website, any use that is not authorized is prohibited, you may use the website for lawful purposes only and are responsible for all content you may transmit.</p>
+<p>By using the website you indicate that you understand and accept the terms, conditions and risks relating to its use, you also agree to review the terms and conditions periodically.</p>
+<p>Do you agree?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-7-6">
+          <div class="section-divider">
+            <h2>7.6. Maryland (Maryland Health Connections)</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="maryland-perjurio">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Maryland Health Connections — Pena de Perjurio, 5 Años Impuestos, Votación y Medicaid</h3>
+                  <p class="scenario-when">Declaración final de solicitud en Maryland Health Connections (perjurio hasta 10 años, 5 años impuestos, MHBE registro electoral, reembolso Medicaid, firma verbal).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-maryland-perjurio">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-maryland-perjurio-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-maryland-perjurio-es">
+              <p>Estoy firmando esta solicitud bajo la pena de perjurio, es decir, que si no he brindado información que sea verdadera a mi leal saber y entender entonces podría ser sujeto de penalidades criminales</p>
+<p>Entiendo que necesito reportar los cambios de mi dirección, ingreso económico de en mi casa o mi estatus migratorio o mi estatus de seguro de salud de forma inmediata para determinar si estos cambios pueden determinar cambios que afecten mi elegibilidad para la cobertura o ayuda financiera</p>
+<p>Entiendo que Maryland health connections usará información de otras fuentes estatales y federales para verificar mi solicitud y determinar mi elegibilidad</p>
+<p>Maryland health connection va a usar información de mi devolución de impuestos anual por los siguientes cinco años cuando sea tiempo de renovar mi cobertura para determinar mi elegibilidad de forma gratuita o a bajo costo para mi cobertura al siguiente año</p>
+<p>Entiendo que puedo cambiar estos 5 años entre 5 a cualquier número de años en cualquier momento</p>
+<p>Dar información falsa para la solicitud o todo el registro es perjurio y puede condenarse con prisión por hasta 10 años y la violación de las leyes de elección puede ser castigado por mil dolares o prisión por hasta 5 años o ambos.</p>
+<p>Doy consentimiento para que la información de mi registro de votación sea electrónicamente enviada por MHBE al State Board of Elections (“Consejo Estatal de Elecciones”) con el propósito de registrar las votaciones</p>
+<p>Si me inscribo a Medicaid, entiendo que el Maryland medicaid program puede buscar reembolso de otros seguros o terceras entidades</p>
+<p>Puedo ser responsable de mis gastos médicos si recibo dinero relacionado a gastos médicos donde la cantidad de dinero sea mayor o igual al pago de Medicaid</p>
+<p>Entiendo que mi firma electrónica sea escrita con consentimiento verbal es una firma electrónica en mi representación que acepta los términos y condiciones mencionados anteriormente</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-maryland-perjurio-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-maryland-perjurio-en">
+              <p>Im signing this application under penalty of perjury, this means if i have not provided information that is truthful to the best of my knowledge then i can be subject to criminal penalty</p>
+<p>I understand I need to report changes in address income household or immigration or health insurance that is right to determine if the changes affect my eligibility for coverage or financial help</p>
+<p>I understand that MHC will use data from other state and federal sources to verify my application and determine eligibility</p>
+<p>MHC will use information from my annual taz returns for the next five years when its time to renew my coverage to determine my eligibility fir ir at low cost coverage</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-7-7">
+          <div class="section-divider">
+            <h2>7.7. Illinois (Get Covered Illinois)</h2>
+            <span class="sec-tag">3 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="illinois-autorizacion-agente">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Get Covered Illinois — Autorización de Agente / Corredor</h3>
+                  <p class="scenario-when">Casilla de permiso para que el corredor/agente envíe la solicitud, firme el Marketplace Agreement e ingrese datos de pago.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-illinois-autorizacion-agente">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-illinois-autorizacion-agente-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-illinois-autorizacion-agente-es">
+              <p>Autorizo a este agente a acceder, ingresar y actualizar información en mi solicitud en línea. Asimismo, otorgo permiso al agente para enviar mi solicitud completa, la selección de mi plan y el Acuerdo del Mercado de Seguros (Marketplace Agreement), lo que incluye firmar la solicitud y dicho acuerdo en mi nombre. Autorizo a este agente a ingresar la información de pago en mi nombre, y entiendo que la prima del seguro que he seleccionado será cargada a mi cuenta por mi compañía de seguros de salud.</p>
+<p>¿Tengo su permiso para marcar esta casilla?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-illinois-autorizacion-agente-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-illinois-autorizacion-agente-en">
+              <p>I authorize this broker to access, enter and update information in my online application. I further grant permission to the agent or broker to submit my completed application, plan selection and Marketplace Agreement, including, signing application and Marketplace Agreement on my behalf. I grant permission to this broker to enter payment information on my behalf and I understand that the insurance premium that I selected would be charged to my account by my health insurance company.</p>
+<p>Do I have your permission to check this off?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="illinois-revocacion">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Fraude, Cierre y Cambios</span>
+                    <span class="phone-badge">📞 866-311-1119</span>
+                  </div>
+                  <h3 class="scenario-title">Get Covered Illinois — Revocación de Autorización</h3>
+                  <p class="scenario-when">Casilla informando cómo revocar al agente en el panel de control o llamando al 866-311-1119.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-illinois-revocacion">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-illinois-revocacion-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-illinois-revocacion-es">
+              <p>Entiendo que puedo revocar la autorización otorgada a este agente en cualquier momento a través de mi cuenta o panel de control, o bien llamando al Centro de Asistencia de Get Covered Illinois al 866 311 11 19.</p>
+<p>¿Tengo su permiso para marcar esta opción?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-illinois-revocacion-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-illinois-revocacion-en">
+              <p>I understand that I can revoque authorization for this broker at any time through my account or dashboard or by calling Get Covered Illinois Assistance Center at 866 311 11 19.</p>
+<p>Do I have your permission to check this off?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="illinois-reasignacion-firma">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitudes y Firma</span>
+                    <span class="phone-badge">📞 866-311-1119</span>
+                  </div>
+                  <h3 class="scenario-title">Get Covered Illinois — Reasignación dentro de la Agencia y Firma Electrónica</h3>
+                  <p class="scenario-when">Casillas finales sobre otros agentes certificados de la misma agencia y firma electrónica escribiendo el nombre.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t7-illinois-reasignacion-firma">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-illinois-reasignacion-firma-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t7-illinois-reasignacion-firma-es">
+              <p>Entiendo que, si este agente trabaja en una agencia junto a otros agentes certificados, podría permitir que otros agentes certificados de su misma empresa accedan, ingresen y actualicen información en mi solicitud en línea en mi nombre. Si este agente ya no puede seguir brindándome asistencia, es posible que se me asigne automáticamente otro agente certificado dentro de la misma agencia. En caso de ser reasignado a otro agente certificado de la misma agencia, recibiré una notificación; además, puedo revocar esta autorización en cualquier momento a través del panel de control de mi cuenta o llamando al Centro de Asistencia de Get Covered Illinois al 866-311-1119.</p>
+<p>¿Tengo su permiso para marcar esta casilla?</p>
+<p>Al marcar esta casilla e ingresar mi nombre a continuación, estoy firmando mi solicitud de manera electrónica.</p>
+<p>¿Tengo su permiso para marcar esta casilla?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t7-illinois-reasignacion-firma-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t7-illinois-reasignacion-firma-en">
+              <p>I understand that if this broker works in an agency with other certified brokers, this broker may allow other certified brokers in their company to access, enter and update information in my online application on my behalf. If this broker is no longer able to assist me, then I might be automatically assigned to another certified broker within the same agency. If I am reassigned to another certified broker within the same agency I will receive a notice and I can revoque this authorization at any time through my account dashboard or by calling Get Covered Illinois Assistance Center at 866 311 11 19.</p>
+<p>Do I have your permission to check this off?</p>
+<p>By checking this box and typing my name below I am electronically signing my application.</p>
+<p>Do I have your permission to check this off?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+
+      <nav class="topic-footer-nav" aria-label="Navegación entre temas">
+        
+        <a class="footer-nav-link" href="06-asistencia-social-educacion.html">
+          <span class="footer-nav-dir">← Tema anterior</span>
+          <span class="footer-nav-title">6. Asistencia Social y Educación</span>
+        </a>
+        
+        <a class="footer-nav-link" href="08-legal-policial-correccional.html" style="text-align:right;">
+          <span class="footer-nav-dir">Siguiente tema →</span>
+          <span class="footer-nav-title">8. Legal, 911 y Correccional</span>
+        </a>
+      </nav>
+    </main>
+  </div>
+
+  
+  <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Búsqueda global de guiones">
+      <div class="search-modal-head">
+        <span aria-hidden="true">🔎</span>
+        <input id="search-modal-input" class="search-modal-input" type="search"
+               placeholder="Buscar guion, banco, estado, programa, teléfono (ej: TD Bank, SNAP, Miranda, 911, AT&amp;T)..." autocomplete="off">
+        <button class="icon-btn" id="search-modal-close" type="button">Esc</button>
+      </div>
+      <div class="search-results" id="search-modal-results"></div>
+    </div>
+  </div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c5852">
+  <title>Lady Scripts — Centro de Control (Biblioteca de Guiones)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;0,9..144,640;1,9..144,560&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-root="./" data-lang="both">
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">LS</span>
+        <span>Lady Scripts</span>
+      </a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="topbar-topic-title">Centro de Control</span>
+    </div>
+    <div class="topbar-controls">
+      <button class="search-trigger" type="button" data-open-search>
+        <span class="search-trigger-left"><span>🔎</span><span class="search-trigger-label">Buscar guion...</span></span>
+        <span class="kbd">/</span>
+      </button>
+      <div class="seg-group" role="group" aria-label="Idioma visible">
+        <button class="seg-btn active" type="button" data-set-lang="both">ES + EN</button>
+        <button class="seg-btn" type="button" data-set-lang="es">ES</button>
+        <button class="seg-btn" type="button" data-set-lang="en">EN</button>
+      </div>
+      <button class="icon-btn" id="font-minus" type="button" title="Reducir tamaño de texto">A−</button>
+      <button class="icon-btn" id="font-plus" type="button" title="Aumentar tamaño de texto">A+</button>
+      <button class="icon-btn" id="theme-toggle" type="button">☾ Oscuro</button>
+      <a class="portal-back-link" href="../index.html" title="Volver al Centro de Interpretación">← Portal</a>
+    </div>
+  </header>
+
+  <nav class="topic-strip" aria-label="Temas de la biblioteca">
+    <a class="topic-pill active" href="index.html"><span class="topic-pill-num">⌂</span>Inicio</a>
+    <a class="topic-pill topic-theme-1" href="temas/01-herramientas-protocolos.html"><span class="topic-pill-num">1</span>Protocolos y Herramientas</a>
+    <a class="topic-pill topic-theme-2" href="temas/02-banca-credito-cobranza.html"><span class="topic-pill-num">2</span>Banca, Crédito y Cobranza</a>
+    <a class="topic-pill topic-theme-3" href="temas/03-telecom-tecnologia-vehiculos.html"><span class="topic-pill-num">3</span>Telecom, Tech y Vehículos</a>
+    <a class="topic-pill topic-theme-4" href="temas/04-seguros-medicos-salud.html"><span class="topic-pill-num">4</span>Seguros Médicos y Salud</a>
+    <a class="topic-pill topic-theme-5" href="temas/05-seguros-auto-declaraciones.html"><span class="topic-pill-num">5</span>Seguros de Auto y Statements</a>
+    <a class="topic-pill topic-theme-6" href="temas/06-asistencia-social-educacion.html"><span class="topic-pill-num">6</span>Asistencia Social y Educación</a>
+    <a class="topic-pill topic-theme-7" href="temas/07-programas-por-estado.html"><span class="topic-pill-num">7</span>Programas por Estado</a>
+    <a class="topic-pill topic-theme-8" href="temas/08-legal-policial-correccional.html"><span class="topic-pill-num">8</span>Legal, 911 y Correccional</a>
+  </nav>
+
+  <main class="hub-shell">
+    <section class="hub-hero">
+      <span class="hub-hero-kicker">Biblioteca Bilingüe · ES / EN</span>
+      <h1><em>Lady Scripts</em> — Centro de Control</h1>
+      <p class="hub-hero-lead">
+        Consulta rápida de guiones, disclosures, protocolos de intervención, teléfonos y cuestionarios interactivos para llamadas en vivo.
+      </p>
+      <div class="hub-search-bar">
+        <button class="hub-search-btn" type="button" data-open-search>
+          <span>🔎 Buscar guion, banco, estado, programa o teléfono...</span>
+          <span class="kbd">/</span>
+        </button>
+        <a class="icon-btn" href="temas/01-herramientas-protocolos.html#alfabeto-militar" style="height:44px;padding:0 14px;">🔤 Deletreador NATO</a>
+        <a class="icon-btn" href="temas/01-herramientas-protocolos.html#dial-out-protocolo" style="height:44px;padding:0 14px;">📞 DIAL-OUT</a>
+      </div>
+      <div class="hub-stats">
+        <span class="hub-stat"><strong>8</strong> temas</span>
+        <span class="hub-stat"><strong>41</strong> secciones</span>
+        <span class="hub-stat"><strong>94</strong> escenarios bilingües</span>
+        <span class="hub-stat">Atajo de búsqueda: <strong>/</strong> o <strong>Ctrl+K</strong></span>
+      </div>
+    </section>
+
+    <section aria-labelledby="pinned-heading">
+      <div class="hub-section-head">
+        <h2 id="pinned-heading">★ Guiones fijados</h2>
+        <span class="hub-section-sub">Acceso inmediato durante turno</span>
+      </div>
+      <div id="hub-pinned-container">
+        <div class="hub-pinned-empty">Aún no has fijado guiones. Abre cualquier tema y pulsa <strong>☆ Fijar</strong> en los guiones que más uses para tenerlos aquí a un clic.</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="topics-heading">
+      <div class="hub-section-head">
+        <h2 id="topics-heading">Biblioteca por tema</h2>
+        <span class="hub-section-sub">Selecciona un módulo para explorar sus escenarios</span>
+      </div>
+      <div class="hub-topics-grid" id="hub-topics-grid">
+        <a class="topic-card topic-theme-1" href="temas/01-herramientas-protocolos.html">
+          <div class="topic-card-top">
+            <span class="topic-card-num">Tema 1 de 8</span>
+            <span class="topic-card-count">5 secciones · 16 escenarios</span>
+          </div>
+          <h3>Herramientas del Intérprete y Protocolos de Llamada</h3>
+          <p>Portales operativos LLS/HQ, alfabeto militar NATO interactivo, marcación saliente (DIAL-OUT), avisos de grabación/TCPA y frases clave de intervención.</p>
+          <div class="topic-card-foot"><span>Abrir tema</span><span aria-hidden="true">→</span></div>
+        </a>
+        <a class="topic-card topic-theme-2" href="temas/02-banca-credito-cobranza.html">
+          <div class="topic-card-top">
+            <span class="topic-card-num">Tema 2 de 8</span>
+            <span class="topic-card-count">7 secciones · 19 escenarios</span>
+          </div>
+          <h3>Banca, Tarjetas de Crédito, Préstamos y Cobranza</h3>
+          <p>Disclosures bancarios generales (Citi/ACH, ingresos, usuarios autorizados, alertas, aumentos de crédito), Barclays, TD Bank, Old National Bank, Wells Fargo, Credit Acceptance y Mini Miranda.</p>
+          <div class="topic-card-foot"><span>Abrir tema</span><span aria-hidden="true">→</span></div>
+        </a>
+        <a class="topic-card topic-theme-3" href="temas/03-telecom-tecnologia-vehiculos.html">
+          <div class="topic-card-top">
+            <span class="topic-card-num">Tema 3 de 8</span>
+            <span class="topic-card-count">4 secciones · 10 escenarios</span>
+          </div>
+          <h3>Servicios Telefónicos, Internet, Tecnología y Vehículos</h3>
+          <p>Guiones completos de AT&amp;T (CPNI, FCC, fraude/denegación, portabilidad, Internet Air, crédito, autopago, IMEI, eSIM), Con Edison, OnStar/Chevrolet y Fire TV Stick.</p>
+          <div class="topic-card-foot"><span>Abrir tema</span><span aria-hidden="true">→</span></div>
+        </a>
+        <a class="topic-card topic-theme-4" href="temas/04-seguros-medicos-salud.html">
+          <div class="topic-card-top">
+            <span class="topic-card-num">Tema 4 de 8</span>
+            <span class="topic-card-count">6 secciones · 9 escenarios</span>
+          </div>
+          <h3>Seguros Médicos y Salud</h3>
+          <p>Medicare y planes DSNP, Cigna/SIGNA Health Care, entrevista completa de bienvenida UnitedHealthcare Kids (UHC), BioPlus PHI, Personal Health Monitoring y esquema de vacunación.</p>
+          <div class="topic-card-foot"><span>Abrir tema</span><span aria-hidden="true">→</span></div>
+        </a>
+        <a class="topic-card topic-theme-5" href="temas/05-seguros-auto-declaraciones.html">
+          <div class="topic-card-top">
+            <span class="topic-card-num">Tema 5 de 8</span>
+            <span class="topic-card-count">3 secciones · 4 escenarios</span>
+          </div>
+          <h3>Seguros de Auto y Declaraciones Grabadas (Recorded Statements)</h3>
+          <p>Vocabulario bilingüe de coberturas Progressive Insurance, pagos y cancelación Erie Insurance, y protocolo/cuestionario completo de Declaraciones Grabadas de accidentes.</p>
+          <div class="topic-card-foot"><span>Abrir tema</span><span aria-hidden="true">→</span></div>
+        </a>
+        <a class="topic-card topic-theme-6" href="temas/06-asistencia-social-educacion.html">
+          <div class="topic-card-top">
+            <span class="topic-card-num">Tema 6 de 8</span>
+            <span class="topic-card-count">4 secciones · 12 escenarios</span>
+          </div>
+          <h3>Programas de Asistencia Social, Federal y Educación</h3>
+          <p>Seguro Social (SSA), guiones completos de SNAP (firma telefónica, no discriminación, requisitos laborales, ABAWD, audiencia imparcial), WIC (derechos, nutricionista, fórmula) y Educación (IEP Rights y Connection Academy).</p>
+          <div class="topic-card-foot"><span>Abrir tema</span><span aria-hidden="true">→</span></div>
+        </a>
+        <a class="topic-card topic-theme-7" href="temas/07-programas-por-estado.html">
+          <div class="topic-card-top">
+            <span class="topic-card-num">Tema 7 de 8</span>
+            <span class="topic-card-count">7 secciones · 19 escenarios</span>
+          </div>
+          <h3>Recursos y Programas por Estado (CA, NY, NE, FL, WA, MD, IL)</h3>
+          <p>Guiones estatales completos: California (WellCare, Covered CA, Medi-Cal SF), New York (NYC, NY State Health, Entrevista HRA, SCRIE), Nebraska DCF, Florida DCF, Washington Health Plan Finder, Maryland Health Connections e Illinois Get Covered.</p>
+          <div class="topic-card-foot"><span>Abrir tema</span><span aria-hidden="true">→</span></div>
+        </a>
+        <a class="topic-card topic-theme-8" href="temas/08-legal-policial-correccional.html">
+          <div class="topic-card-top">
+            <span class="topic-card-num">Tema 8 de 8</span>
+            <span class="topic-card-count">5 secciones · 5 escenarios</span>
+          </div>
+          <h3>Procedimientos Legales, Policiales y Correccionales</h3>
+          <p>Advertencia Miranda y Waiver, guía rápida de Emergencias 911 y Paramédicos, los 10 Derechos ante CPS, entrevista en Centro de Detención Juvenil y Revisión Médica Correccional.</p>
+          <div class="topic-card-foot"><span>Abrir tema</span><span aria-hidden="true">→</span></div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Búsqueda global de guiones">
+      <div class="search-modal-head">
+        <span aria-hidden="true">🔎</span>
+        <input id="search-modal-input" class="search-modal-input" type="search"
+               placeholder="Buscar guion, banco, estado, programa, teléfono (ej: TD Bank, SNAP, Miranda, 911, AT&amp;T)..." autocomplete="off">
+        <button class="icon-btn" id="search-modal-close" type="button">Esc</button>
+      </div>
+      <div class="search-results" id="search-modal-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/search-index.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

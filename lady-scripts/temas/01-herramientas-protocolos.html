@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1. Protocolos y Herramientas — Lady Scripts</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body class="topic-theme-1" data-root="../" data-lang="both">
+  
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Menú de escenarios">☰ Escenarios</button>
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">LS</span>
+        <span>Lady Scripts</span>
+      </a>
+      <span class="breadcrumb-sep">/</span><span class="topbar-topic-title">1. Protocolos y Herramientas</span>
+    </div>
+    <div class="topbar-controls">
+      <button class="search-trigger" type="button" data-open-search>
+        <span class="search-trigger-left"><span>🔎</span><span class="search-trigger-label">Buscar guion...</span></span>
+        <span class="kbd">/</span>
+      </button>
+      
+      <div class="seg-group" role="group" aria-label="Idioma visible">
+        <button class="seg-btn active" type="button" data-set-lang="both">ES + EN</button>
+        <button class="seg-btn" type="button" data-set-lang="es">ES</button>
+        <button class="seg-btn" type="button" data-set-lang="en">EN</button>
+      </div>
+      <button class="icon-btn" id="font-minus" type="button" title="Reducir tamaño de texto">A−</button>
+      <button class="icon-btn" id="font-plus" type="button" title="Aumentar tamaño de texto">A+</button>
+      <button class="icon-btn" id="theme-toggle" type="button">☾ Oscuro</button>
+    </div>
+  </header>
+
+  <nav class="topic-strip" aria-label="Temas de la biblioteca">
+  <a class="topic-pill " href="../index.html"><span class="topic-pill-num">⌂</span>Inicio</a>
+  <a class="topic-pill topic-theme-1 active" href="../temas/01-herramientas-protocolos.html"><span class="topic-pill-num">1</span>Protocolos y Herramientas</a>
+  <a class="topic-pill topic-theme-2 " href="../temas/02-banca-credito-cobranza.html"><span class="topic-pill-num">2</span>Banca, Crédito y Cobranza</a>
+  <a class="topic-pill topic-theme-3 " href="../temas/03-telecom-tecnologia-vehiculos.html"><span class="topic-pill-num">3</span>Telecom, Tech y Vehículos</a>
+  <a class="topic-pill topic-theme-4 " href="../temas/04-seguros-medicos-salud.html"><span class="topic-pill-num">4</span>Seguros Médicos y Salud</a>
+  <a class="topic-pill topic-theme-5 " href="../temas/05-seguros-auto-declaraciones.html"><span class="topic-pill-num">5</span>Seguros de Auto y Statements</a>
+  <a class="topic-pill topic-theme-6 " href="../temas/06-asistencia-social-educacion.html"><span class="topic-pill-num">6</span>Asistencia Social y Educación</a>
+  <a class="topic-pill topic-theme-7 " href="../temas/07-programas-por-estado.html"><span class="topic-pill-num">7</span>Programas por Estado</a>
+  <a class="topic-pill topic-theme-8 " href="../temas/08-legal-policial-correccional.html"><span class="topic-pill-num">8</span>Legal, 911 y Correccional</a>
+</nav>
+
+  <div class="page-shell">
+    <aside class="sidebar" id="topic-sidebar" aria-label="Escenarios del tema">
+      <div class="sidebar-heading">
+        <span>Escenarios (16)</span>
+        <a href="../index.html" style="font-size:0.74rem;text-transform:none;letter-spacing:0;">← Inicio</a>
+      </div>
+      <input id="sidebar-filter" class="sidebar-filter" type="search" placeholder="Filtrar en este tema..." autocomplete="off">
+      <ul class="sidebar-nav">
+        <li class="sidebar-group-title">1.1 Enlaces y Portales del Intérprete</li><li><a class="sidebar-link" href="#portales-interprete">Portales Operativos, Soporte y Búsqueda de ZIP</a></li><li class="sidebar-group-title">1.2 Alfabeto Militar (Military Alphabet)</li><li><a class="sidebar-link" href="#alfabeto-militar">Deletreo Fonético NATO (A – Z) + Deletreador en Vivo</a></li><li class="sidebar-group-title">1.3 Protocolo de Marcación Saliente (DIAL-OUT) y Marcación Internacional</li><li><a class="sidebar-link" href="#dial-out-protocolo">Marcación Saliente (DIAL-OUT) y Flujo según Respuesta</a></li><li class="sidebar-group-title">1.4 Avisos Generales de Grabación y Privacidad (Disclosures)</li><li><a class="sidebar-link" href="#recording-disclosure">Recording Disclosure (Implied Dual Party Consent — DPC)</a></li><li><a class="sidebar-link" href="#cell-phone-tcpa">Cell Phone Collection (TCPA)</a></li><li><a class="sidebar-link" href="#email-capture">Email Capture (Captura de Correo Electrónico)</a></li><li><a class="sidebar-link" href="#sms-permiso">Mensaje de Texto (Permiso y Tarifas)</a></li><li class="sidebar-group-title">1.5 Key Protocol Phrases (Intervenciones del Intérprete)</li><li><a class="sidebar-link" href="#protocol-a-requests">A. Solicitudes al Cliente o LEP (Repetición, Término Desconocido y Aclaración)</a></li><li><a class="sidebar-link" href="#protocol-b-segments">B. Obtener Segmentos Cortos (Obtaining Workable Segments)</a></li><li><a class="sidebar-link" href="#protocol-c-lack-opportunity">C. Sin Oportunidad de Interpretar (Handling Lack of Opportunity)</a></li><li><a class="sidebar-link" href="#protocol-d-informed">D. Mantener Informado al Cliente (Keeping the Client Informed)</a></li><li><a class="sidebar-link" href="#protocol-e-same-language">E. Cliente y LEP Comienzan a Hablar en el Mismo Idioma</a></li><li><a class="sidebar-link" href="#protocol-f-background">F. Voces en el Fondo (Voices Heard in the Background)</a></li><li><a class="sidebar-link" href="#protocol-g-offensive">G. Lenguaje Ofensivo (Use of Offensive Language)</a></li><li><a class="sidebar-link" href="#protocol-h-hold">H. El LEP Inicia Conversación Mientras Están en Espera (On Hold)</a></li><li><a class="sidebar-link" href="#protocol-i-location">I. Pregunta sobre Ubicación o Nacionalidad del Intérprete</a></li>
+      </ul>
+    </aside>
+
+    <main class="topic-main">
+      <div class="topic-banner">
+        <span class="topic-badge">Tema 1 de 8 · 5 secciones · 16 escenarios</span>
+        <h1>Herramientas del Intérprete y Protocolos de Llamada</h1>
+        <p>Portales operativos LLS/HQ, alfabeto militar NATO interactivo, marcación saliente (DIAL-OUT), avisos de grabación/TCPA y frases clave de intervención.</p>
+      </div>
+
+      
+        <section id="sec-1-1">
+          <div class="section-divider">
+            <h2>1.1. Enlaces y Portales del Intérprete</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="portales-interprete">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Portales y Referencias</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Portales Operativos, Soporte y Búsqueda de ZIP</h3>
+                  <p class="scenario-when">Acceso rápido durante turno: HQ, NICE, LLS Portal, Workday, Rackspace, Interpreter Connect, formularios de soporte y códigos postales de EE. UU.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-portales-interprete">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                <div class="links-grid">
+            <div class="link-card">
+              <a class="link-card-title" href="https://www.myonehub.com.mx/login/" target="_blank" rel="noopener noreferrer">Portal de colaboradores HQ ↗</a>
+              <span class="link-card-url">https://www.myonehub.com.mx/login/</span>
+              <span class="link-card-note">Acceso principal de colaboradores HQ</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://docs.google.com/forms/d/e/1FAIpQLScfeOJsu11doVwHfxWloAoIl611-FIV8M81SeXe__RzQTIYAw/viewform" target="_blank" rel="noopener noreferrer">Support Request form DOCS ↗</a>
+              <span class="link-card-url">https://docs.google.com/forms/d/e/1FAIpQLScfeOJsu11doVwHfxWloAoIl611-FIV8M81SeXe__RzQTIYAw/viewform</span>
+              <span class="link-card-note">Formulario de soporte DOCS</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://docs.google.com/forms/d/e/1FAIpQLSfFjrBnX5S1gjw-J_Ognbm4yTtI2ErauFgIdKE1AyLtUHQxEw/viewform?pli=1" target="_blank" rel="noopener noreferrer">Support Request form HQ LLS ↗</a>
+              <span class="link-card-url">https://docs.google.com/forms/d/e/1FAIpQLSfFjrBnX5S1gjw-J_Ognbm4yTtI2ErauFgIdKE1AyLtUHQxEw/viewform?pli=1</span>
+              <span class="link-card-note">Formulario de soporte HQ LLS</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="mailto:erc-lls1@humanquality.com.mx" target="_blank" rel="noopener noreferrer">Constancias laborales ↗</a>
+              <span class="link-card-url">erc-lls1@humanquality.com.mx</span>
+              <span class="link-card-note">Correo para solicitar constancias laborales</span>
+              <button class="copy-mini" type="button" style="align-self:flex-start;margin-top:4px;" data-copy-text="erc-lls1@humanquality.com.mx">Copiar correo</button>
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://languageline-wfm.nicecloudsvc.com" target="_blank" rel="noopener noreferrer">NICE (WFM) ↗</a>
+              <span class="link-card-url">https://languageline-wfm.nicecloudsvc.com</span>
+              <span class="link-card-note">Horarios y gestión de turnos LanguageLine</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://lls.my.salesforce-sites.com/saml/StartSSO" target="_blank" rel="noopener noreferrer">LLS Portal (SSO) ↗</a>
+              <span class="link-card-url">https://lls.my.salesforce-sites.com/saml/StartSSO</span>
+              <span class="link-card-note">Portal Salesforce LanguageLine Solutions</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://wd5.myworkday.com" target="_blank" rel="noopener noreferrer">My Workday ↗</a>
+              <span class="link-card-url">https://wd5.myworkday.com</span>
+              <span class="link-card-note">Portal administrativo Workday</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://app.rackspace.com" target="_blank" rel="noopener noreferrer">Rackspace - @llsinterpreter.com ↗</a>
+              <span class="link-card-url">https://app.rackspace.com</span>
+              <span class="link-card-note">Correo corporativo de intérprete</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://interpreterconnect.myllsworld.com/prod/" target="_blank" rel="noopener noreferrer">Interpreter Connect ↗</a>
+              <span class="link-card-url">https://interpreterconnect.myllsworld.com/prod/</span>
+              <span class="link-card-note">Plataforma de llamadas Interpreter Connect</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://apps.rackspace.com/a/webmail.php?wsid=2d8d29b8967f41ca9ea41e8e0188d21c-8dc73f7dd96c420baf314ac8ef63ae13" target="_blank" rel="noopener noreferrer">Report suspicious email - Rackspace ↗</a>
+              <span class="link-card-url">https://apps.rackspace.com/a/webmail.php?wsid=2d8d29b8967f41ca9ea41e8e0188d21c-8dc73f7dd96c420baf314ac8ef63ae13</span>
+              <span class="link-card-note">Reporte de correos sospechosos en Rackspace</span>
+              
+            </div>
+            <div class="link-card">
+              <a class="link-card-title" href="https://www.unitedstateszipcodes.org/79903/" target="_blank" rel="noopener noreferrer">USA ZipCodes (ZIP, dirección, ciudad o condado) ↗</a>
+              <span class="link-card-url">https://www.unitedstateszipcodes.org/79903/</span>
+              <span class="link-card-note">Verificación rápida de códigos postales y direcciones en EE. UU.</span>
+              
+            </div></div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-1-2">
+          <div class="section-divider">
+            <h2>1.2. Alfabeto Militar (Military Alphabet)</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="alfabeto-militar">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Portales y Referencias</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Deletreo Fonético NATO (A – Z) + Deletreador en Vivo</h3>
+                  <p class="scenario-when">Al deletrear nombres, apellidos, direcciones, correos electrónicos o códigos de confirmación por teléfono.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-alfabeto-militar">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="nato-tool">
+          <label for="nato-input" style="display:block;font-size:0.8rem;font-weight:700;margin-bottom:6px;color:var(--accent-ink);">
+            Deletreador NATO instantáneo (escribe un nombre, apellido o código):
+          </label>
+          <input id="nato-input" class="nato-input" type="text" placeholder="Ej: OPORTO, GARCIA, ZX-49..." autocomplete="off">
+          <div id="nato-output" class="nato-output"></div>
+        </div>
+        <div class="nato-grid"><div class="nato-cell"><span class="nato-letter">A</span><strong>Alpha</strong></div><div class="nato-cell"><span class="nato-letter">B</span><strong>Bravo</strong></div><div class="nato-cell"><span class="nato-letter">C</span><strong>Charlie</strong></div><div class="nato-cell"><span class="nato-letter">D</span><strong>Delta</strong></div><div class="nato-cell"><span class="nato-letter">E</span><strong>Echo</strong></div><div class="nato-cell"><span class="nato-letter">F</span><strong>Foxtrot</strong></div><div class="nato-cell"><span class="nato-letter">G</span><strong>Golf</strong></div><div class="nato-cell"><span class="nato-letter">H</span><strong>Hotel</strong></div><div class="nato-cell"><span class="nato-letter">I</span><strong>India</strong></div><div class="nato-cell"><span class="nato-letter">J</span><strong>Juliet</strong></div><div class="nato-cell"><span class="nato-letter">K</span><strong>Kilo</strong></div><div class="nato-cell"><span class="nato-letter">L</span><strong>Lima</strong></div><div class="nato-cell"><span class="nato-letter">M</span><strong>Mike</strong></div><div class="nato-cell"><span class="nato-letter">N</span><strong>November</strong></div><div class="nato-cell"><span class="nato-letter">O</span><strong>Oscar</strong></div><div class="nato-cell"><span class="nato-letter">P</span><strong>Papa</strong></div><div class="nato-cell"><span class="nato-letter">Q</span><strong>Quebec</strong></div><div class="nato-cell"><span class="nato-letter">R</span><strong>Romeo</strong></div><div class="nato-cell"><span class="nato-letter">S</span><strong>Sierra</strong></div><div class="nato-cell"><span class="nato-letter">T</span><strong>Tango</strong></div><div class="nato-cell"><span class="nato-letter">U</span><strong>Uniform</strong></div><div class="nato-cell"><span class="nato-letter">V</span><strong>Victor</strong></div><div class="nato-cell"><span class="nato-letter">W</span><strong>Whiskey</strong></div><div class="nato-cell"><span class="nato-letter">X</span><strong>X-ray</strong></div><div class="nato-cell"><span class="nato-letter">Y</span><strong>Yankee</strong></div><div class="nato-cell"><span class="nato-letter">Z</span><strong>Zulu</strong></div></div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-1-3">
+          <div class="section-divider">
+            <h2>1.3. Protocolo de Marcación Saliente (DIAL-OUT) y Marcación Internacional</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="dial-out-protocolo">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Marcación Saliente (DIAL-OUT) y Flujo según Respuesta</h3>
+                  <p class="scenario-when">Cuando el cliente te pide llamar a un tercero (LEP), dejar un mensaje de voz o reintentar si no contestan.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-dial-out-protocolo">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="note-box" style="margin-top:0;margin-bottom:14px;">
+          <strong>Marcación internacional:</strong> International dial: + <span class="var-slot">(country area code)</span> ph #
+        </div>
+        <div class="lang-pane en" style="margin-bottom:14px;">
+          <div class="lang-pane-head">
+            <span class="lang-pill">DIAL-OUT · Preguntas iniciales al cliente</span>
+            <button class="copy-mini" type="button" data-copy-target="#t1-dial-out-protocolo-init">Copiar preguntas</button>
+          </div>
+          <div class="script-text" id="t1-dial-out-protocolo-init">
+            <ul style="list-style:none;padding-left:0;"><li>1. Can I have the name and number of the person we are calling, please?</li><li>2. How would you like me to introduce you?</li><li>3. If we reach a voicemail. Would you like me to leave a message or call back number?</li><li>4. May I place you on a brief hold while I make the call?</li></ul>
+          </div>
+        </div>
+        <div style="font-size:0.82rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;color:var(--text-muted);margin-bottom:6px;">Flujo según respuesta</div>
+        <div class="flow-grid">
+            <div class="flow-step">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px;">
+                <span class="flow-step-label" style="margin:0;">Si alguien contesta</span>
+                <button class="copy-mini" type="button" data-copy-target="#t1-dial-out-protocolo-br1">Copiar</button>
+              </div>
+              <div class="script-text" id="t1-dial-out-protocolo-br1"><p>Buen día, ¿estoy hablando con <span class="var-slot">(LEP)</span>?</p></div>
+            </div>
+            <div class="flow-step">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px;">
+                <span class="flow-step-label" style="margin:0;">Si NO es el LEP</span>
+                <button class="copy-mini" type="button" data-copy-target="#t1-dial-out-protocolo-br2">Copiar</button>
+              </div>
+              <div class="script-text" id="t1-dial-out-protocolo-br2"><p>Ask the client for instructions.</p></div>
+            </div>
+            <div class="flow-step">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px;">
+                <span class="flow-step-label" style="margin:0;">Si SÍ es el LEP</span>
+                <button class="copy-mini" type="button" data-copy-target="#t1-dial-out-protocolo-br3">Copiar</button>
+              </div>
+              <div class="script-text" id="t1-dial-out-protocolo-br3"><p>Continue with message.</p></div>
+            </div>
+            <div class="flow-step">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px;">
+                <span class="flow-step-label" style="margin:0;">No contesta — Dejar mensaje de voz</span>
+                <button class="copy-mini" type="button" data-copy-target="#t1-dial-out-protocolo-br4">Copiar</button>
+              </div>
+              <div class="script-text" id="t1-dial-out-protocolo-br4"><p>Buen día, este mensaje es para <span class="var-slot">(LEP)</span>. Le llama <span class="var-slot">(CLIENT)</span> a través de un intérprete. <span class="var-slot">(MENSAJE)</span>. Que tenga un buen día.</p></div>
+            </div>
+            <div class="flow-step">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px;">
+                <span class="flow-step-label" style="margin:0;">Al cliente (después del buzón de voz)</span>
+                <button class="copy-mini" type="button" data-copy-target="#t1-dial-out-protocolo-br5">Copiar</button>
+              </div>
+              <div class="script-text" id="t1-dial-out-protocolo-br5"><p>Sir/ Ma&#x27;am, unfortunately we reached a voicemail. Is there any other number you would like me to try? Or would you like me to try a second time?</p></div>
+            </div>
+            <div class="flow-step">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:6px;">
+                <span class="flow-step-label" style="margin:0;">No contesta — SIN dejar mensaje (al cliente)</span>
+                <button class="copy-mini" type="button" data-copy-target="#t1-dial-out-protocolo-br6">Copiar</button>
+              </div>
+              <div class="script-text" id="t1-dial-out-protocolo-br6"><p>Sir/ Ma&#x27;am, unfortunately the LEP didn&#x27;t pick up. Is there any other number you would like me to try? Or would you like me to try a second time?</p></div>
+            </div></div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-1-4">
+          <div class="section-divider">
+            <h2>1.4. Avisos Generales de Grabación y Privacidad (Disclosures)</h2>
+            <span class="sec-tag">4 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="recording-disclosure">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Recording Disclosure (Implied Dual Party Consent — DPC)</h3>
+                  <p class="scenario-when">Al iniciar la llamada cuando el agente avisa que la llamada puede ser grabada o monitoreada.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-recording-disclosure">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t1-recording-disclosure-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t1-recording-disclosure-es">
+              <p>&quot;Esta llamada puede ser grabada o monitoreada.&quot;</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t1-recording-disclosure-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t1-recording-disclosure-en">
+              <p>This call may be recorded or monitored.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="cell-phone-tcpa">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Cell Phone Collection (TCPA)</h3>
+                  <p class="scenario-when">Cuando el cliente solicita o registra un número de celular y pide consentimiento para llamadas automatizadas o SMS.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-cell-phone-tcpa">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t1-cell-phone-tcpa-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t1-cell-phone-tcpa-es">
+              <p>Al proporcionarnos un numero de celular o un numero que luego se convierta en un numero de celular para cuenta(s) que termina(n) en al <span class="var-slot">(last 4 digits of identified cards)</span>, acepta que nosotros o nuestros proveedores de servicios, puedan contactarle a ese numero por medio de llamadas automatizadas, pregrabadas o de voz artificial, o por mensaje de texto. Podrian aplicarse cargo segun su plan de telefonia movil. ¿Esta de acuerdo?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t1-cell-phone-tcpa-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t1-cell-phone-tcpa-en">
+              <p>By giving us a cell number or a number later converted to a cell number ending in <span class="var-slot">XXXX</span> , you agree that we or our service providers can contact you at that number by autodialer, recorded or artificial voice, or a text. Your phone plan charges may apply. Do you agree?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="email-capture">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Email Capture (Captura de Correo Electrónico)</h3>
+                  <p class="scenario-when">Al recopilar la dirección de correo electrónico para avisos de cuenta y mensajes promocionales.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-email-capture">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t1-email-capture-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t1-email-capture-es">
+              <p>Al proporcionar su dirección de correo electrónico acepta suministrarse para que le envíen mensajes promocionales y relacionados con la cuenta.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t1-email-capture-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t1-email-capture-en">
+              <p>By providing your email address, we may send you account related and promotional emails.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="sms-permiso">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Mensaje de Texto (Permiso y Tarifas)</h3>
+                  <p class="scenario-when">Cuando el agente solicita permiso para enviar un SMS y advierte posibles tarifas de datos.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-sms-permiso">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t1-sms-permiso-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t1-sms-permiso-es">
+              <p>¿Me da permiso de mandarle un mensaje de texto? Se podrían aplicar tarifas de mensajería de datos.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t1-sms-permiso-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t1-sms-permiso-en">
+              <p>Data messaging rates may apply.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-1-5">
+          <div class="section-divider">
+            <h2>1.5. Key Protocol Phrases (Intervenciones del Intérprete)</h2>
+            <span class="sec-tag">9 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="protocol-a-requests">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">A. Solicitudes al Cliente o LEP (Repetición, Término Desconocido y Aclaración)</h3>
+                  <p class="scenario-when">Cuando necesitas pedir repetición, verificar un término poco común o aclarar una palabra con múltiples significados.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-protocol-a-requests">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane en" style="margin-bottom:10px;">
+              <div class="lang-pane-head"><span class="lang-pill">Repetition (Pedir repetición)</span></div>
+              
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-a-requests-p1-1" style="flex:1;"><p>May the interpreter ask Mrs. Lugo to repeat her last response?</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-a-requests-p1-1">Copiar</button>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-a-requests-p1-2" style="flex:1;"><p>The interpreter respectfully requests a repetition of the last three words.</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-a-requests-p1-2">Copiar</button>
+                </div>
+            </div>
+
+            <div class="lang-pane en" style="margin-bottom:10px;">
+              <div class="lang-pane-head"><span class="lang-pill">When Unfamiliar Terms Are Used (Término desconocido)</span></div>
+              
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-a-requests-p2-1" style="flex:1;"><p>I’m sorry, this is the interpreter sir/ma’am, please allow me a minute to verify a term with Mrs.<span class="var-slot">______</span></p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-a-requests-p2-1">Copiar</button>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-a-requests-p2-2" style="flex:1;"><p>This is the interpreter, Mrs. <span class="var-slot">____</span>, would you please explain the term “home preservation”?</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-a-requests-p2-2">Copiar</button>
+                </div>
+            </div>
+
+            <div class="lang-pane en" style="margin-bottom:10px;">
+              <div class="lang-pane-head"><span class="lang-pill">Clarification (Aclaración de término ambiguo)</span></div>
+              
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-a-requests-p3-1" style="flex:1;"><p>Excuse me, the interpreter requests a clarification, I’m sorry but Mr/Mrs. <span class="var-slot">_____</span> used a term that has multiple meanings. May I ask for it, please?</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-a-requests-p3-1">Copiar</button>
+                </div>
+            </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="protocol-b-segments">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">B. Obtener Segmentos Cortos (Obtaining Workable Segments)</h3>
+                  <p class="scenario-when">Cuando el hablante habla demasiado largo sin pausas y necesitas que divida la información.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-protocol-b-segments">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane en" style="margin-bottom:10px;">
+              <div class="lang-pane-head"><span class="lang-pill">Al cliente o LEP</span></div>
+              
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-b-segments-p1-1" style="flex:1;"><p>Sir/ma’am, to ensure accuracy and quality, the interpreter would appreciate if you could give me the information in shorter/smaller segments.</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-b-segments-p1-1">Copiar</button>
+                </div>
+            </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="protocol-c-lack-opportunity">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">C. Sin Oportunidad de Interpretar (Handling Lack of Opportunity)</h3>
+                  <p class="scenario-when">Cuando las partes continuaron hablando o cambiaron de tema antes de que pudieras interpretar lo dicho.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-protocol-c-lack-opportunity">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane en" style="margin-bottom:10px;">
+              <div class="lang-pane-head"><span class="lang-pill">Intervención transparente</span></div>
+              
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-c-lack-opportunity-p1-1" style="flex:1;"><p>This is the interpreter speaking, <span class="var-slot">(Doctor, Your Honor)</span>. The interpreter did not have an opportunity to interpret the statement just made. How would you like the interpreter to proceed?</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-c-lack-opportunity-p1-1">Copiar</button>
+                </div>
+            </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="protocol-d-informed">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">D. Mantener Informado al Cliente (Keeping the Client Informed)</h3>
+                  <p class="scenario-when">Después de haber pedido repetición o verificado un dato con el LEP, para reportar de vuelta al cliente.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-protocol-d-informed">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane en" style="margin-bottom:10px;">
+              <div class="lang-pane-head"><span class="lang-pill">Reporte de transparencia</span></div>
+              
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-d-informed-p1-1" style="flex:1;"><p>The interpreter repeated the question and this is what Mrs./Mr. <span class="var-slot">______</span> replied:</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-d-informed-p1-1">Copiar</button>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-d-informed-p1-2" style="flex:1;"><p>The interpreter verified the information, and it is...</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-d-informed-p1-2">Copiar</button>
+                </div>
+            </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="protocol-e-same-language">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">E. Cliente y LEP Comienzan a Hablar en el Mismo Idioma</h3>
+                  <p class="scenario-when">Cuando el cliente y el LEP comienzan a comunicarse directamente en español o inglés sin intérprete.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-protocol-e-same-language">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane en" style="margin-bottom:10px;">
+              <div class="lang-pane-head"><span class="lang-pill">Confirmar si permaneces en línea</span></div>
+              
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-e-same-language-p1-1" style="flex:1;"><p>Sir/Ma’am, this is the interpreter. Would you like me to remain on the line in case any clarification is needed?</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-e-same-language-p1-1">Copiar</button>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-e-same-language-p1-2" style="flex:1;"><p>Sir/Ma’am, this is the interpreter. I just wanted to let you know that I am standing by and ready to assist you should there be a need.</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-e-same-language-p1-2">Copiar</button>
+                </div>
+            </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="protocol-f-background">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">F. Voces en el Fondo (Voices Heard in the Background)</h3>
+                  <p class="scenario-when">Cuando escuchas a una tercera persona dictando o dando respuestas al cliente/LEP en el fondo.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-protocol-f-background">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane en" style="margin-bottom:10px;">
+              <div class="lang-pane-head"><span class="lang-pill">Aviso al cliente</span></div>
+              
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-f-background-p1-1" style="flex:1;"><p>Excuse me, this is the interpreter speaking, there is another person providing the answers for your client in the background.</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-f-background-p1-1">Copiar</button>
+                </div>
+            </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="protocol-g-offensive">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">G. Lenguaje Ofensivo (Use of Offensive Language)</h3>
+                  <p class="scenario-when">Cuando el hablante utiliza insultos o lenguaje ofensivo y debes consultar si el cliente desea que se interprete.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-protocol-g-offensive">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane en" style="margin-bottom:10px;">
+              <div class="lang-pane-head"><span class="lang-pill">Reporte al cliente</span></div>
+              
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-g-offensive-p1-1" style="flex:1;"><p>This is the interpreter reporting that the gentleman is using offensive language; would you like me to interpret that?</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-g-offensive-p1-1">Copiar</button>
+                </div>
+            </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="protocol-h-hold">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">H. El LEP Inicia Conversación Mientras Están en Espera (On Hold)</h3>
+                  <p class="scenario-when">Cuando el cliente pone la llamada en hold y el LEP empieza a hacerte preguntas o conversar contigo.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-protocol-h-hold">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane en" style="margin-bottom:10px;">
+              <div class="lang-pane-head"><span class="lang-pill">Respuesta cortés manteniendo el rol</span></div>
+              
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-h-hold-p1-1" style="flex:1;"><p>Just a moment, please, we’re on hold; if you don’t mind, could you ask this question when the nurse is back on the line?</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-h-hold-p1-1">Copiar</button>
+                </div>
+            </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="protocol-i-location">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">I. Pregunta sobre Ubicación o Nacionalidad del Intérprete</h3>
+                  <p class="scenario-when">Cuando el cliente o LEP te pregunta desde dónde trabajas o de dónde eres.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t1-protocol-i-location">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane en" style="margin-bottom:10px;">
+              <div class="lang-pane-head"><span class="lang-pill">Respuestas estándar</span></div>
+              
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-i-location-p1-1" style="flex:1;"><p>I’m working from my home office in the US.</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-i-location-p1-1">Copiar</button>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--border);margin-bottom:6px;">
+                  <div class="script-text" id="t1-protocol-i-location-p1-2" style="flex:1;"><p>I’m originally from Gibraltar.</p></div>
+                  <button class="copy-mini" type="button" data-copy-target="#t1-protocol-i-location-p1-2">Copiar</button>
+                </div>
+            </div>
+              </div>
+            </article>
+        </section>
+
+      <nav class="topic-footer-nav" aria-label="Navegación entre temas">
+        
+        <a class="footer-nav-link" href="../index.html">
+          <span class="footer-nav-dir">← Volver</span>
+          <span class="footer-nav-title">Centro de Control (Inicio)</span>
+        </a>
+        
+        <a class="footer-nav-link" href="02-banca-credito-cobranza.html" style="text-align:right;">
+          <span class="footer-nav-dir">Siguiente tema →</span>
+          <span class="footer-nav-title">2. Banca, Crédito y Cobranza</span>
+        </a>
+      </nav>
+    </main>
+  </div>
+
+  
+  <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Búsqueda global de guiones">
+      <div class="search-modal-head">
+        <span aria-hidden="true">🔎</span>
+        <input id="search-modal-input" class="search-modal-input" type="search"
+               placeholder="Buscar guion, banco, estado, programa, teléfono (ej: TD Bank, SNAP, Miranda, 911, AT&amp;T)..." autocomplete="off">
+        <button class="icon-btn" id="search-modal-close" type="button">Esc</button>
+      </div>
+      <div class="search-results" id="search-modal-results"></div>
+    </div>
+  </div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

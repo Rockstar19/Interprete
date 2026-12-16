@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3. Telecom, Tech y Vehículos — Lady Scripts</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body class="topic-theme-3" data-root="../" data-lang="both">
+  
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Menú de escenarios">☰ Escenarios</button>
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">LS</span>
+        <span>Lady Scripts</span>
+      </a>
+      <span class="breadcrumb-sep">/</span><span class="topbar-topic-title">3. Telecom, Tech y Vehículos</span>
+    </div>
+    <div class="topbar-controls">
+      <button class="search-trigger" type="button" data-open-search>
+        <span class="search-trigger-left"><span>🔎</span><span class="search-trigger-label">Buscar guion...</span></span>
+        <span class="kbd">/</span>
+      </button>
+      
+      <div class="seg-group" role="group" aria-label="Idioma visible">
+        <button class="seg-btn active" type="button" data-set-lang="both">ES + EN</button>
+        <button class="seg-btn" type="button" data-set-lang="es">ES</button>
+        <button class="seg-btn" type="button" data-set-lang="en">EN</button>
+      </div>
+      <button class="icon-btn" id="font-minus" type="button" title="Reducir tamaño de texto">A−</button>
+      <button class="icon-btn" id="font-plus" type="button" title="Aumentar tamaño de texto">A+</button>
+      <button class="icon-btn" id="theme-toggle" type="button">☾ Oscuro</button>
+    </div>
+  </header>
+
+  <nav class="topic-strip" aria-label="Temas de la biblioteca">
+  <a class="topic-pill " href="../index.html"><span class="topic-pill-num">⌂</span>Inicio</a>
+  <a class="topic-pill topic-theme-1 " href="../temas/01-herramientas-protocolos.html"><span class="topic-pill-num">1</span>Protocolos y Herramientas</a>
+  <a class="topic-pill topic-theme-2 " href="../temas/02-banca-credito-cobranza.html"><span class="topic-pill-num">2</span>Banca, Crédito y Cobranza</a>
+  <a class="topic-pill topic-theme-3 active" href="../temas/03-telecom-tecnologia-vehiculos.html"><span class="topic-pill-num">3</span>Telecom, Tech y Vehículos</a>
+  <a class="topic-pill topic-theme-4 " href="../temas/04-seguros-medicos-salud.html"><span class="topic-pill-num">4</span>Seguros Médicos y Salud</a>
+  <a class="topic-pill topic-theme-5 " href="../temas/05-seguros-auto-declaraciones.html"><span class="topic-pill-num">5</span>Seguros de Auto y Statements</a>
+  <a class="topic-pill topic-theme-6 " href="../temas/06-asistencia-social-educacion.html"><span class="topic-pill-num">6</span>Asistencia Social y Educación</a>
+  <a class="topic-pill topic-theme-7 " href="../temas/07-programas-por-estado.html"><span class="topic-pill-num">7</span>Programas por Estado</a>
+  <a class="topic-pill topic-theme-8 " href="../temas/08-legal-policial-correccional.html"><span class="topic-pill-num">8</span>Legal, 911 y Correccional</a>
+</nav>
+
+  <div class="page-shell">
+    <aside class="sidebar" id="topic-sidebar" aria-label="Escenarios del tema">
+      <div class="sidebar-heading">
+        <span>Escenarios (10)</span>
+        <a href="../index.html" style="font-size:0.74rem;text-transform:none;letter-spacing:0;">← Inicio</a>
+      </div>
+      <input id="sidebar-filter" class="sidebar-filter" type="search" placeholder="Filtrar en este tema..." autocomplete="off">
+      <ul class="sidebar-nav">
+        <li class="sidebar-group-title">3.1 AT&amp;T (Privacidad, FCC, Fraude, Portabilidad, Internet Air, Pagos y Equipos)</li><li><a class="sidebar-link" href="#att-cpni-privacidad">AT&amp;T — Privacidad (CPNI / Marketing)</a></li><li><a class="sidebar-link" href="#att-fcc-broadband">AT&amp;T — FCC Broadband Facts</a></li><li><a class="sidebar-link" href="#att-service-denied">AT&amp;T — Service Denied 8 (Global Fraud Management Team)</a></li><li><a class="sidebar-link" href="#att-portability">AT&amp;T — Portability (Portabilidad y Mensajes de Voz)</a></li><li><a class="sidebar-link" href="#att-tech-install">AT&amp;T — Tech Installation (AT&amp;T Internet Air)</a></li><li><a class="sidebar-link" href="#att-credit-app-autopay">AT&amp;T — Verificación de Crédito, Descarga de App y Autopago</a></li><li><a class="sidebar-link" href="#att-imei-esim">AT&amp;T — Soporte de Equipo: IMEI #, eSIM y Datos/Tarifas Internet Air</a></li><li class="sidebar-group-title">3.2 Con Edison (Servicios públicos)</li><li><a class="sidebar-link" href="#con-edison">Con Edison — Correo Low Income Rate y Permiso de Llamada</a></li><li class="sidebar-group-title">3.3 OnStar / Chevrolet</li><li><a class="sidebar-link" href="#onstar-chevrolet">OnStar / Chevrolet — Reiniciar Vehículo y Vincular Cuenta</a></li><li class="sidebar-group-title">3.4 Fire TV Stick</li><li><a class="sidebar-link" href="#fire-tv-stick">Fire TV Stick — Definición y Explicación Rápida</a></li>
+      </ul>
+    </aside>
+
+    <main class="topic-main">
+      <div class="topic-banner">
+        <span class="topic-badge">Tema 3 de 8 · 4 secciones · 10 escenarios</span>
+        <h1>Servicios Telefónicos, Internet, Tecnología y Vehículos</h1>
+        <p>Guiones completos de AT&amp;T (CPNI, FCC, fraude/denegación, portabilidad, Internet Air, crédito, autopago, IMEI, eSIM), Con Edison, OnStar/Chevrolet y Fire TV Stick.</p>
+      </div>
+
+      
+        <section id="sec-3-1">
+          <div class="section-divider">
+            <h2>3.1. AT&amp;T (Privacidad, FCC, Fraude, Portabilidad, Internet Air, Pagos y Equipos)</h2>
+            <span class="sec-tag">7 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="att-cpni-privacidad">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">AT&amp;T — Privacidad (CPNI / Marketing)</h3>
+                  <p class="scenario-when">Al pedir permiso bajo la ley federal de privacidad para ofrecer productos de las compañías de AT&amp;T.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t3-att-cpni-privacidad">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t3-att-cpni-privacidad-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t3-att-cpni-privacidad-es">
+              <p>Bajo la ley federal de privacidad, es su derecho y nuestro deber proteger la información de su cuenta. ¿Me autoriza usar su información durante esta llamada para discutir los productos que ofrecen las compañías de AT&amp;T? Su decisión no afectará su servicio.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t3-att-cpni-privacidad-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t3-att-cpni-privacidad-en">
+              <p>Under federal privacy law, it is your right and our duty to protect your account information. May I use your information during this call to discuss products offered by AT&amp;T companies? Your decision will not affect your service.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="att-fcc-broadband">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitud / Evaluación</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">AT&amp;T — FCC Broadband Facts</h3>
+                  <p class="scenario-when">Cuando el agente ofrece enviar por correo la ficha de datos de banda ancha exigida por la FCC.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t3-att-fcc-broadband">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t3-att-fcc-broadband-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t3-att-fcc-broadband-es">
+              <p>El FCC requiere que ATT le ofrezca información de banda ancha sobre los planes ATT para ayudarle a elegir un plan. Hágame saber si le gustaría que le mande esta información por correo electrónico</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t3-att-fcc-broadband-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t3-att-fcc-broadband-en">
+              <p>The FCC requires ATT to offer you broadband facts about ATT plans to help you decide on a plan. Let me know if you would like me to email that to you</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="att-service-denied">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Fraude, Cierre y Cambios</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">AT&amp;T — Service Denied 8 (Global Fraud Management Team)</h3>
+                  <p class="scenario-when">Verificación de seguridad con preguntas de opción múltiple y notificación de solicitud denegada por el equipo global de fraude.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t3-att-service-denied">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t3-att-service-denied-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t3-att-service-denied-es">
+              <p>Datos solicitados: Name, passcode (4 digits)</p>
+<p>En base a la información que nos ha solicitado, su solicitud de servicios no puede ser completada en este momento, no tengo acceso al motivo de la negación, El informe no muestra por qué no se puede completar en este momento. Agradecemos su interés en formar parte de ATT. La respuesta del sistema dice que infortunadamente no se puede aprobar la petición esta vez. Esta solicitud fue denegada en este caso. La AFCC requiere que ATT le de toda la información y detalles de su plan y otros para que usted pueda decidir libremente. ¿Da usted permiso para que ATT le mande información sobre su plan a su correo electrónico?.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t3-att-service-denied-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t3-att-service-denied-en">
+              <p>-For your protection and security, I&#x27;ll be asking a series of a few questions that are generated by the, these questions are multiple option answers, these questions might or might not apply to you. Are you ready?</p>
+<p>Based on the information you have provided to us, your application for services can no be completed at this time, I do not have access to the reason of the denied, The data does not show why it cannot be completed at this time. We appreciate your interest to be part of ATT. Unfortunately, this time we can not approve this request and the application was denied.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="att-portability">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Soporte Técnico</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">AT&amp;T — Portability (Portabilidad y Mensajes de Voz)</h3>
+                  <p class="scenario-when">Antes de portar una línea a AT&amp;T para advertir que se borrarán los mensajes de voz.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t3-att-portability">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t3-att-portability-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t3-att-portability-es">
+              <p>Tiene mensajes de voz importantes en este número? Una vez que la línea esté completamente activada todos los mensajes de voz serán borrados</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t3-att-portability-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t3-att-portability-en">
+              <p>Do you have important voicemail in this number?, Once fully activated line, all voice messages will be deleted</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="att-tech-install">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Soporte Técnico</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">AT&amp;T — Tech Installation (AT&amp;T Internet Air)</h3>
+                  <p class="scenario-when">Instrucciones de instalación del módem/HUB Internet Air, repetidores de señal, orientación al Este y app Smart Home Manager.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t3-att-tech-install">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t3-att-tech-install-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t3-att-tech-install-es">
+              <p>El servicio de acceso a la banda ancha de ATT AIR es de 1500 pies cuadrados, ¿Su casa es más grande que esto?</p>
+<p>Si es así, necesitará un repetidor de señal por para los 200 pies cuadrados por $10 y podrá contratar hasta 4 repetidores sin costo adicional.</p>
+<p>Si quiere modificar alguna información en su cuenta, por favor vaya a myatndt.com donde podrá activar o modificar su número de internet inalámbrico.</p>
+<p>Para poder usar su equipo deberá bajar primero la aplicación a su celular. Deberá aceptar los términos y condiciones que están en el correo que se le envió.</p>
+<p>Al conectar su equipo a la pared le pedirá el nombre de usuario y la contraseña que tiene en la parte de atrás de su modem. Cuando lo haya reconocido tendrá que poner su equipo viendo hacia el lado Este ya que usamos las torres de celular. Cuando el HUB esté parpadeando en verde podrá escanear el QR con el app de su teléfono.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t3-att-tech-install-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t3-att-tech-install-en">
+              <p>Most be present someone older +18.</p>
+<p>Any pets?</p>
+<p>AT&amp;T Internet Air couldn&#x27;t be easier to set up. Just open the box and scan the QR code to access a clear step-by-step guide. Our AT&amp;T Smart Home Manager app makes the setup process foolproof by helping you find the best spot in your home for the strongest connection.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="att-credit-app-autopay">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Pagos y ACH</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">AT&amp;T — Verificación de Crédito, Descarga de App y Autopago</h3>
+                  <p class="scenario-when">Al pedir permiso de verificación de crédito (posible prepago), guiar la descarga de la app y leer el disclosure de autopago.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t3-att-credit-app-autopay">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane es" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">Credit disclosure y descarga de app (ES) · ES · Español</span>
+                <button class="copy-mini" type="button" data-copy-target="#t3-att-credit-app-autopay-b1">Copiar</button>
+              </div>
+              <div class="script-text" id="t3-att-credit-app-autopay-b1"><p>Ahora tendremos que hacer una verificación de su historial de crédito: Por seguridad, esto podría causar una petición de un prepago. ¿Está ud. De acuerdo?</p>
+<p>Tiene ud. Un celular Android o I Phone?</p>
+<p>Para ayudar a conectar su nuevo equipo baje la aplicación:</p>
+<p>En Android, vaya a My play store y baje desde ahí la aplicación de ATT</p>
+<p>En I Phone vaya a I Phone store y de ahí baje la app de ATT</p></div>
+            </div>
+
+            <div class="lang-pane es" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">AUTOPAGO (ES) · ES · Español</span>
+                <button class="copy-mini" type="button" data-copy-target="#t3-att-credit-app-autopay-b2">Copiar</button>
+              </div>
+              <div class="script-text" id="t3-att-credit-app-autopay-b2"><p>Al aceptar el auto pago, ud. Acepta que se haga el pago mensual de la cantidad acordada.</p>
+<p>Se necesitará que el titular de la cuenta actualice la información con su institución bancaria.</p>
+<p>Si quisiera cancelar el autopago lo podrá hacer desde la página att.com pero esto podría causar que no reciba los descuentos que le brinda el autopago.</p></div>
+            </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="att-imei-esim">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Soporte Técnico</span>
+                    <span class="phone-badge">📞 855-398-7197 / 1-800-288-2020</span>
+                  </div>
+                  <h3 class="scenario-title">AT&amp;T — Soporte de Equipo: IMEI #, eSIM y Datos/Tarifas Internet Air</h3>
+                  <p class="scenario-when">Cuando necesitas guiar al usuario a encontrar el IMEI de 15 dígitos, activar la eSIM o consultar tarifas/teléfonos de Internet Air.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t3-att-imei-esim">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="flow-grid" style="margin-top:0;">
+          <div class="flow-step">
+            <div class="flow-step-label">IMEI # (15 dígitos)</div>
+            <p style="margin:0 0 6px;"><strong>EN:</strong> Settings → General → Scroll down → About → IMEI # 32…..</p>
+            <p style="margin:0;"><strong>ES:</strong> Ajustes / Configuración → General → Información / Sobre / Acerca de → IMEI # <span class="var-slot">3____</span> (15 dig)</p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-label">eSIM (Activación)</div>
+            <p style="margin:0;">Settings → Cellular → Activate / Add e-sim → Connecting to web</p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-label">Internet Air — Datos y Tarifas</div>
+            <ul style="margin:0;padding-left:18px;">
+              <li><strong>Internet Air ph#:</strong> 855-398-7197</li>
+              <li><strong>Customer care ph:</strong> 1-800-288-2020</li>
+              <li>ATT is a Simple plan, same rate-price always. There may be times EA speed may be slow because of bussie connection.</li>
+              <li><strong>ATT deliver speed:</strong> 75/225 MBS | <strong>Upload:</strong> 10/30 MBS</li>
+              <li><strong>EA price:</strong> $60/month (no autopay) | $55/month (set autopay)</li>
+              <li><strong>Netgeer:</strong> $65 – $105</li>
+            </ul>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-3-2">
+          <div class="section-divider">
+            <h2>3.2. Con Edison (Servicios públicos)</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="con-edison">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Soporte Técnico</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Con Edison — Correo Low Income Rate y Permiso de Llamada</h3>
+                  <p class="scenario-when">Llamadas de servicios públicos Con Edison (tarifa de bajos ingresos y permiso de devolución de llamada).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t3-con-edison">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane neutral" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">Datos y Permiso de Llamada · Guion / Referencia</span>
+                <button class="copy-mini" type="button" data-copy-target="#t3-con-edison-b1">Copiar</button>
+              </div>
+              <div class="script-text" id="t3-con-edison-b1"><p>Correo: lowincomrate@edcon.com</p>
+<p>Autopago / Permiso de llamada: Does ConEdison have permission to call back to this phone number?</p></div>
+            </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-3-3">
+          <div class="section-divider">
+            <h2>3.3. OnStar / Chevrolet</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="onstar-chevrolet">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Soporte Técnico</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">OnStar / Chevrolet — Reiniciar Vehículo y Vincular Cuenta</h3>
+                  <p class="scenario-when">Guía paso a paso para hacer recycle del vehículo y vincular cuenta en my.chevrolet.com.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t3-onstar-chevrolet">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                <div class="flow-grid" style="margin-top:0;">
+            <div class="flow-step">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                <span class="flow-step-label" style="margin:0;">Recycle vehicle (Reiniciar vehículo)</span>
+                <button class="copy-mini" type="button" data-copy-target="#t3-onstar-chevrolet-st1">Copiar</button>
+              </div>
+              <div class="script-text" id="t3-onstar-chevrolet-st1"><p>- turn off vehicle</p>
+<p>- open driver door 30 sec.</p></div>
+            </div>
+            <div class="flow-step">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                <span class="flow-step-label" style="margin:0;">Link account (my.chevrolet.com)</span>
+                <button class="copy-mini" type="button" data-copy-target="#t3-onstar-chevrolet-st2">Copiar</button>
+              </div>
+              <div class="script-text" id="t3-onstar-chevrolet-st2"><p>my.chevrolet.com</p>
+<p>Monito - log in</p>
+<p>- (hang up the phone from the steering wheel)</p>
+<p>Circle - initials</p>
+<p>….wait two min.</p>
+<p>- start the car</p>
+<p>Acc - acc overview</p>
+<p>Plans and services</p></div>
+            </div></div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-3-4">
+          <div class="section-divider">
+            <h2>3.4. Fire TV Stick</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="fire-tv-stick">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Portales y Referencias</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Fire TV Stick — Definición y Explicación Rápida</h3>
+                  <p class="scenario-when">Al explicar brevemente qué es un Fire TV Stick durante soporte técnico o compras.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t3-fire-tv-stick">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane es" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">Descripción (ES) · ES · Español</span>
+                <button class="copy-mini" type="button" data-copy-target="#t3-fire-tv-stick-b1">Copiar</button>
+              </div>
+              <div class="script-text" id="t3-fire-tv-stick-b1"><p>El Fire TV Stick es un dispositivo de streaming compacto y enchufable que se conecta al puerto HDMI de tu televisor o pantalla. Le permite transmitir contenidos de varios servicios en línea como Netflix, Amazon Prime Video, Hulu y más.</p></div>
+            </div>
+              </div>
+            </article>
+        </section>
+
+      <nav class="topic-footer-nav" aria-label="Navegación entre temas">
+        
+        <a class="footer-nav-link" href="02-banca-credito-cobranza.html">
+          <span class="footer-nav-dir">← Tema anterior</span>
+          <span class="footer-nav-title">2. Banca, Crédito y Cobranza</span>
+        </a>
+        
+        <a class="footer-nav-link" href="04-seguros-medicos-salud.html" style="text-align:right;">
+          <span class="footer-nav-dir">Siguiente tema →</span>
+          <span class="footer-nav-title">4. Seguros Médicos y Salud</span>
+        </a>
+      </nav>
+    </main>
+  </div>
+
+  
+  <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Búsqueda global de guiones">
+      <div class="search-modal-head">
+        <span aria-hidden="true">🔎</span>
+        <input id="search-modal-input" class="search-modal-input" type="search"
+               placeholder="Buscar guion, banco, estado, programa, teléfono (ej: TD Bank, SNAP, Miranda, 911, AT&amp;T)..." autocomplete="off">
+        <button class="icon-btn" id="search-modal-close" type="button">Esc</button>
+      </div>
+      <div class="search-results" id="search-modal-results"></div>
+    </div>
+  </div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

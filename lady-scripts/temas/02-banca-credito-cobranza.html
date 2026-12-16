@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2. Banca, Crédito y Cobranza — Lady Scripts</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body class="topic-theme-2" data-root="../" data-lang="both">
+  
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Menú de escenarios">☰ Escenarios</button>
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">LS</span>
+        <span>Lady Scripts</span>
+      </a>
+      <span class="breadcrumb-sep">/</span><span class="topbar-topic-title">2. Banca, Crédito y Cobranza</span>
+    </div>
+    <div class="topbar-controls">
+      <button class="search-trigger" type="button" data-open-search>
+        <span class="search-trigger-left"><span>🔎</span><span class="search-trigger-label">Buscar guion...</span></span>
+        <span class="kbd">/</span>
+      </button>
+      
+      <div class="seg-group" role="group" aria-label="Idioma visible">
+        <button class="seg-btn active" type="button" data-set-lang="both">ES + EN</button>
+        <button class="seg-btn" type="button" data-set-lang="es">ES</button>
+        <button class="seg-btn" type="button" data-set-lang="en">EN</button>
+      </div>
+      <button class="icon-btn" id="font-minus" type="button" title="Reducir tamaño de texto">A−</button>
+      <button class="icon-btn" id="font-plus" type="button" title="Aumentar tamaño de texto">A+</button>
+      <button class="icon-btn" id="theme-toggle" type="button">☾ Oscuro</button>
+    </div>
+  </header>
+
+  <nav class="topic-strip" aria-label="Temas de la biblioteca">
+  <a class="topic-pill " href="../index.html"><span class="topic-pill-num">⌂</span>Inicio</a>
+  <a class="topic-pill topic-theme-1 " href="../temas/01-herramientas-protocolos.html"><span class="topic-pill-num">1</span>Protocolos y Herramientas</a>
+  <a class="topic-pill topic-theme-2 active" href="../temas/02-banca-credito-cobranza.html"><span class="topic-pill-num">2</span>Banca, Crédito y Cobranza</a>
+  <a class="topic-pill topic-theme-3 " href="../temas/03-telecom-tecnologia-vehiculos.html"><span class="topic-pill-num">3</span>Telecom, Tech y Vehículos</a>
+  <a class="topic-pill topic-theme-4 " href="../temas/04-seguros-medicos-salud.html"><span class="topic-pill-num">4</span>Seguros Médicos y Salud</a>
+  <a class="topic-pill topic-theme-5 " href="../temas/05-seguros-auto-declaraciones.html"><span class="topic-pill-num">5</span>Seguros de Auto y Statements</a>
+  <a class="topic-pill topic-theme-6 " href="../temas/06-asistencia-social-educacion.html"><span class="topic-pill-num">6</span>Asistencia Social y Educación</a>
+  <a class="topic-pill topic-theme-7 " href="../temas/07-programas-por-estado.html"><span class="topic-pill-num">7</span>Programas por Estado</a>
+  <a class="topic-pill topic-theme-8 " href="../temas/08-legal-policial-correccional.html"><span class="topic-pill-num">8</span>Legal, 911 y Correccional</a>
+</nav>
+
+  <div class="page-shell">
+    <aside class="sidebar" id="topic-sidebar" aria-label="Escenarios del tema">
+      <div class="sidebar-heading">
+        <span>Escenarios (19)</span>
+        <a href="../index.html" style="font-size:0.74rem;text-transform:none;letter-spacing:0;">← Inicio</a>
+      </div>
+      <input id="sidebar-filter" class="sidebar-filter" type="search" placeholder="Filtrar en este tema..." autocomplete="off">
+      <ul class="sidebar-nav">
+        <li class="sidebar-group-title">2.1 Avisos Generales Bancarios y de Tarjetas (Disclosures)</li><li><a class="sidebar-link" href="#bank-net-income">Net Income Capture (Captura de Ingresos Netos Anuales)</a></li><li><a class="sidebar-link" href="#bank-income-confirm">Income Confirmation (Confirmación de Ingresos)</a></li><li><a class="sidebar-link" href="#bank-close-account">Close Account (Aviso General de Cierre de Cuenta)</a></li><li><a class="sidebar-link" href="#bank-one-time-ach">One Time Payments (ACH / Citi — Pago Único por Teléfono)</a></li><li><a class="sidebar-link" href="#bank-add-user-patriot">Agregar Usuario Autorizado — Ley Federal / Lavado de Dinero (A veces)</a></li><li><a class="sidebar-link" href="#bank-add-authorized-user">Add an Authorized User (Términos de Usuario Autorizado)</a></li><li><a class="sidebar-link" href="#bank-add-employee">Add an Employee (Agregar Empleado Autorizado)</a></li><li><a class="sidebar-link" href="#bank-enroll-alerts">Enroll in Alerts (Inscripción en Servicio de Alertas)</a></li><li><a class="sidebar-link" href="#bank-cli-request">Aumento de Línea de Crédito — Solicitud y Consulta de Buró (5 Variantes)</a></li><li class="sidebar-group-title">2.2 Barclays (Cierre de cuenta)</li><li><a class="sidebar-link" href="#barclays-cancellation">Barclays — Credit Card Cancellation Disclosure</a></li><li class="sidebar-group-title">2.3 TD Bank (Autorización, Fraude y Pagos)</li><li><a class="sidebar-link" href="#tdbank-confidencialidad">TD Bank — Confidencialidad y Permiso de Intérprete en la Línea</a></li><li><a class="sidebar-link" href="#tdbank-fraude">TD Bank — Cuenta Afectada por Fraude y Restricción</a></li><li><a class="sidebar-link" href="#tdbank-payments">TD Bank — Payments (Transferencia Electrónica Única)</a></li><li class="sidebar-group-title">2.4 Old National Bank (Pago por teléfono)</li><li><a class="sidebar-link" href="#old-national-bank-pago">Old National Bank — Autorización de Transferencia por Teléfono</a></li><li class="sidebar-group-title">2.5 Wells Fargo (Inicio de llamada y Pago telefónico)</li><li><a class="sidebar-link" href="#wells-fargo-inicio">Wells Fargo Home — Saludo, Grabación y Permiso de Intérprete LLS</a></li><li><a class="sidebar-link" href="#wells-fargo-pago">Wells Fargo Home — Pago Telefónico Único</a></li><li class="sidebar-group-title">2.6 Credit Acceptance / CAC - Loan Servicing</li><li><a class="sidebar-link" href="#cac-loan-servicing">3rd Party Vendor Authorization (CAC — Loan Servicing)</a></li><li><a class="sidebar-link" href="#cac-repossession">Credit Acceptance — Repossession, Redemption &amp; Remarketing</a></li><li class="sidebar-group-title">2.7 Cobranza de Deudas (Debt Collection / Mini Miranda)</li><li><a class="sidebar-link" href="#debt-collection-mini-miranda">Cobranza General y Mini Miranda (FDCPA)</a></li>
+      </ul>
+    </aside>
+
+    <main class="topic-main">
+      <div class="topic-banner">
+        <span class="topic-badge">Tema 2 de 8 · 7 secciones · 19 escenarios</span>
+        <h1>Banca, Tarjetas de Crédito, Préstamos y Cobranza</h1>
+        <p>Disclosures bancarios generales (Citi/ACH, ingresos, usuarios autorizados, alertas, aumentos de crédito), Barclays, TD Bank, Old National Bank, Wells Fargo, Credit Acceptance y Mini Miranda.</p>
+      </div>
+
+      
+        <section id="sec-2-1">
+          <div class="section-divider">
+            <h2>2.1. Avisos Generales Bancarios y de Tarjetas (Disclosures)</h2>
+            <span class="sec-tag">9 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="bank-net-income">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitud / Evaluación</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Net Income Capture (Captura de Ingresos Netos Anuales)</h3>
+                  <p class="scenario-when">Al solicitar o actualizar los ingresos netos anuales después de impuestos para una tarjeta o línea de crédito.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-bank-net-income">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-net-income-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-bank-net-income-es">
+              <p>Ingresos netos anuales totales son sus ingresos anuales después de impuestos. Si tiene 21 años o más, puede incluir ingresos de otros a los que razonablemente pueda acceder para pagar sus cuentas. No necesita declarar pensiones de divorcio o alimentar ni demás ingresos de manutención si no desea que se consideren como base para pagar esta deuda.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-net-income-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-bank-net-income-en">
+              <p>May I have your total annual net income? Total Annual Net Income is your yearly income after taxes. If you are 21 or older, you may include income from others that you can reasonably access to pay your bills. You do not have to include alimony, child support, or separate maintenance income if you do not want it considered as a basis for repaying this debt.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="bank-income-confirm">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Solicitud / Evaluación</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Income Confirmation (Confirmación de Ingresos)</h3>
+                  <p class="scenario-when">Para confirmar verbalmente el ingreso anual registrado en una solicitud bancaria.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-bank-income-confirm">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-income-confirm-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-bank-income-confirm-es">
+              <p>Nos gustaría confirmar los ingresos que proporcionó en su solicitud. Usted ha indicado un monto anual por ingresos de <span class="var-slot">(annual income provided from applicant/customer)</span> ¿es correcto?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-income-confirm-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-bank-income-confirm-en">
+              <p>We would like to confirm the annual income that you have supplied on your application. You have indicated an annual income of <span class="var-slot">(annual income provided from application/customer.)</span> Is that correct?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="bank-close-account">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Fraude, Cierre y Cambios</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Close Account (Aviso General de Cierre de Cuenta)</h3>
+                  <p class="scenario-when">Antes de cerrar definitivamente una cuenta o tarjeta de crédito.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-bank-close-account">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-close-account-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-bank-close-account-es">
+              <p>Si cierra su cuenta, no podrá reabrirla.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-close-account-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-bank-close-account-en">
+              <p>If you close your account, you may not be able to reopen it.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="bank-one-time-ach">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Pagos y ACH</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">One Time Payments (ACH / Citi — Pago Único por Teléfono)</h3>
+                  <p class="scenario-when">Autorización de un pago electrónico único (ACH) con ventana de cancelación 5:00 p.m. ET / medianoche ET.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-bank-one-time-ach">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-one-time-ach-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-bank-one-time-ach-es">
+              <p>Usted acepta efectuar un pago ACH por única vez de: $ <span class="var-slot">(payment amount variable)</span> para su <span class="var-slot">(Citi product - 7 variable)</span> que termina en <span class="var-slot">(last 2 of account number – variable)</span> desde su cuenta bancaria que termina en <span class="var-slot">(last 4 of bank account - variable)</span>, a contabilizarse. en <span class="var-slot">(date variable – today or future date)</span> de conformidad con los términos de Pay by Phone en su estado de facturación. Pagos efectuados hoy antes de las 5 p.m., Hora del Este, se pueden cambiar o cancelar en o antes de las 5 p.m., Hora del Este, o si se efectuaron hoy entre las 5 p.m., Hora del Este, y la medianoche, Hora del Este, se pueden cambiar o cancelar a más tardar a la medianoche, Hora del Este, llamando a este número. ¿Tengo su autorización para tomar este pago ahora</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-one-time-ach-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-bank-one-time-ach-en">
+              <p>You agree to a one-time ACH payment of $<span class="var-slot">(amount variable)</span> towards your <span class="var-slot">(credit card name- account variable)</span> ending in <span class="var-slot">(last 2 digit of account variable)</span>, from your bank account ending in <span class="var-slot">(variable last 4 of bank account)</span>, posting on <span class="var-slot">(date variable - today or future date)</span>, in accordance with the Payment by Phone terms in your billing statements. Payments made today prior to 5:00 p.m. ET, can be changed or cancelled by 5:00 p.m. ET, or if made today between 5:00 p.m. ET and midnight ET, can be changed or cancelled by midnight ET by calling us back at this number. Do I have your authorization to take this payment now?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="bank-add-user-patriot">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Fraude, Cierre y Cambios</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Agregar Usuario Autorizado — Ley Federal / Lavado de Dinero (A veces)</h3>
+                  <p class="scenario-when">Aviso de ley federal (USA PATRIOT Act) al abrir cuenta o agregar un usuario autorizado/empleado.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-bank-add-user-patriot">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-add-user-patriot-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-bank-add-user-patriot-es">
+              <p>Con el fin de colaborar con el gobierno en la lucha contra el financiamiento del terrorismo y las actividades de lavado de dinero, la ley federal le exige a todas las instituciones financieras obtener, verificar y registrar la información que identifique a cada persona que abra una cuenta. Esto significa que le solicitaremos su nombre, dirección, fecha de nacimiento, y demás información que nos permita identificarle cuando abra una cuenta. Asimismo, podríamos solicitar ver su licencia de conducir u otros documentos identificatorios; y obtener información de identificación sobre usted o cualquier empleado que agregue a su cuenta.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-add-user-patriot-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-bank-add-user-patriot-en">
+              <p>To help the government fight the funding of terrorism and money laundering activities, federal law requires all financial institutions to obtain, verify, and record information that identifies each person who opens an account. This means that we will ask for your name, address, date of birth, and other information that will allow us to identify you when you open an account. We may also ask to see your driver’s license or other identifying documents; and obtain identification information about you or any authorized user you add to your account.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="bank-add-authorized-user">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Fraude, Cierre y Cambios</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Add an Authorized User (Términos de Usuario Autorizado)</h3>
+                  <p class="scenario-when">Cuando el titular agrega un usuario autorizado a su tarjeta (incluye reporte a buró y posible cargo anual de $50).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-bank-add-authorized-user">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-add-authorized-user-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-bank-add-authorized-user-es">
+              <p>Si usted agrega usuarios autorizados:</p>
+<ul>
+<li>Debe pagar todos los cargos realizados o permitidos por ellos;</li>
+<li>Ellos pueden obtener información de la cuenta;</li>
+<li>Debe comunicarles que podemos informar el desempeño de la cuenta a las agencias de informes de crédito en su nombre antes de que usted los agregue;</li>
+<li>Necesita su permiso para proporcionarnos información sobre ellos y para autorizarnos a compartirla con otros</li>
+</ul>
+<p>Se aplica un cargo anual de $50 por cada usuario autorizado.</p>
+<p>¿Desea agregar un usuario autorizado?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-add-authorized-user-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-bank-add-authorized-user-en">
+              <p>If you add authorized users:</p>
+<ul>
+<li>You must pay charges made or allowed by them</li>
+<li>They can get account information</li>
+<li>You must tell them that we may report account performance to the credit bureaus in their name before you add them</li>
+<li>You need their permission to give us information about them and to let us share it with others.</li>
+</ul>
+<p>SOMETIMES THERE IS FEE INFORMATION PROVIDED</p>
+<p>Would you like to add an authorized user?”</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="bank-add-employee">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Fraude, Cierre y Cambios</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Add an Employee (Agregar Empleado Autorizado)</h3>
+                  <p class="scenario-when">En tarjetas comerciales/empresariales cuando se agrega a un empleado con acceso limitado.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-bank-add-employee">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-add-employee-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-bank-add-employee-es">
+              <p>Si agrega un empleado:</p>
+<ul>
+<li>Debe pagar todos los cargos realizados o permitidos por ellos;</li>
+<li>Necesita su permiso para proporcionarnos información sobre ellos y para autorizarnos a compartirla con otros.</li>
+</ul>
+<p>Los empleados autorizados tienen acceso limitado a la información de su cuenta de tarjeta.</p>
+<p>¿Desea agregar un usuario autorizado?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-add-employee-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-bank-add-employee-en">
+              <p>If you add an employee:</p>
+<ul>
+<li>You must pay charges made or allowed by them;</li>
+<li>You need their permission to give us information about them and to let us share it with others.</li>
+</ul>
+<p>Authorized employees have limited access to your card account information.</p>
+<p>Would you like to add an authorized user?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="bank-enroll-alerts">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Fraude, Cierre y Cambios</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Enroll in Alerts (Inscripción en Servicio de Alertas)</h3>
+                  <p class="scenario-when">Al inscribir al titular en notificaciones por correo electrónico y SMS automatizados.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-bank-enroll-alerts">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-enroll-alerts-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-bank-enroll-alerts-es">
+              <p>Para completar su inscripción, por favor tenga en cuenta la siguiente información importante:</p>
+<ul>
+<li>Usted acepta recibir alertas por email al igual que mensajes de texto a su teléfono móvil mediante un sistema de marcado automatizado.</li>
+<li>Las alertas están sujetas a los términos y condiciones de su proveedor de servicios.</li>
+<li>Las alertas podrían incluir su nombre y información de su cuenta.</li>
+<li>No podemos garantizar el tiempo o la recepción de la alerta y no somos responsables de ninguna consecuencia relacionada.</li>
+<li>Para administrar los mensajes de alerta puede ingresar en línea o comunicarse con el Servicio al Cliente.</li>
+</ul>
+<p>¿Desea que lo inscriba en el servicio de alertas?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-bank-enroll-alerts-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-bank-enroll-alerts-en">
+              <p>To complete your enrollment, please be advised of this important information:</p>
+<ul>
+<li>You agree to receive email alerts and text messages to your mobile phone using an automated dialing system.</li>
+<li>Alerts are subject to your service provider&#x27;s terms and conditions.</li>
+<li>Alerts may include your name and account information.</li>
+<li>We cannot guarantee timing or receipt of the alert and are not responsible for any related impacts.</li>
+<li>To manage alerts you can log in online or contact Customer Service.</li>
+</ul>
+<p>May I sign you up for the Alerting Service?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="bank-cli-request">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Fraude, Cierre y Cambios</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Aumento de Línea de Crédito — Solicitud y Consulta de Buró (5 Variantes)</h3>
+                  <p class="scenario-when">Cuando el cliente solicita un Credit Line Increase (CLI): envío inicial, consulta requerida/no requerida, denegación con revisión y solicitud adicional.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-bank-cli-request">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div style="margin-bottom:14px;">
+              <div style="font-weight:700;font-size:0.9rem;margin-bottom:8px;color:var(--accent-ink);">1) Requested by Customer (Envío de solicitud)</div>
+              <div class="bilingual-grid">
+                <div class="lang-pane es" data-lang-pane="es">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">ES · Español</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-bank-cli-request-m1-es">Copiar ES</button>
+                  </div>
+                  <div class="script-text" id="t2-bank-cli-request-m1-es"><p>Una vez que envíe la solicitud para un aumento en esta línea de crédito, no podremos realizar ningún cambio. He ingresado el total de sus ingresos anuales por <span class="var-slot">(monto en dólares)</span> y el monto de su hipoteca o alquiler mensual por <span class="var-slot">(monto en dólares)</span>. ¿Desea continuar?</p></div>
+                </div>
+                <div class="lang-pane en" data-lang-pane="en">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">EN · English</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-bank-cli-request-m1-en">Copiar EN</button>
+                  </div>
+                  <div class="script-text" id="t2-bank-cli-request-m1-en"><p>Once I submit the request for this credit limit increase, we will not be able to make any changes. I have entered your total annual income as <span class="var-slot">(dollar amount)</span> and your monthly mortgage or rent payment amount as <span class="var-slot">(dollar amount)</span>. Would you like me to continue?</p></div>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <div style="font-weight:700;font-size:0.9rem;margin-bottom:8px;color:var(--accent-ink);">2) Credit Bureau Pull Required (Consulta de buró requerida)</div>
+              <div class="bilingual-grid">
+                <div class="lang-pane es" data-lang-pane="es">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">ES · Español</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-bank-cli-request-m2-es">Copiar ES</button>
+                  </div>
+                  <div class="script-text" id="t2-bank-cli-request-m2-es"><p>Consultaremos su informe de crédito para evaluar su solicitud.</p></div>
+                </div>
+                <div class="lang-pane en" data-lang-pane="en">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">EN · English</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-bank-cli-request-m2-en">Copiar EN</button>
+                  </div>
+                  <div class="script-text" id="t2-bank-cli-request-m2-en"><p>In order to complete your request for a credit limit increase, we will need to pull your credit report. Would you like to continue?</p></div>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <div style="font-weight:700;font-size:0.9rem;margin-bottom:8px;color:var(--accent-ink);">3) Credit Bureau Pull Not Required (Sin consulta de buró)</div>
+              <div class="bilingual-grid">
+                <div class="lang-pane es" data-lang-pane="es">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">ES · Español</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-bank-cli-request-m3-es">Copiar ES</button>
+                  </div>
+                  <div class="script-text" id="t2-bank-cli-request-m3-es"><p>No necesitaremos consultar su informe de crédito, para proporcionar una decisión inmediata</p></div>
+                </div>
+                <div class="lang-pane en" data-lang-pane="en">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">EN · English</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-bank-cli-request-m3-en">Copiar EN</button>
+                  </div>
+                  <div class="script-text" id="t2-bank-cli-request-m3-en"><p>Credit Bureau Pull Not Required</p></div>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <div style="font-weight:700;font-size:0.9rem;margin-bottom:8px;color:var(--accent-ink);">4) Credit Line Increase Denial — Refer for further review</div>
+              <div class="bilingual-grid">
+                <div class="lang-pane es" data-lang-pane="es">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">ES · Español</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-bank-cli-request-m4-es">Copiar ES</button>
+                  </div>
+                  <div class="script-text" id="t2-bank-cli-request-m4-es"><p>Lamentablemente, en este momento no podemos aprobar de forma inmediata su solicitud para un aumento de su límite de crédito. Si usted desea que nuestro departamento de crédito analice su solicitud en mayor profundidad, realizaremos una consulta del informe de crédito. ¿Desea continuar?</p></div>
+                </div>
+                <div class="lang-pane en" data-lang-pane="en">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">EN · English</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-bank-cli-request-m4-en">Copiar EN</button>
+                  </div>
+                  <div class="script-text" id="t2-bank-cli-request-m4-en"><p>Unfortunately, we are unable to instantly approve your credit limit increase at this time. If you would like our credit department to review your request further, a credit bureau report will be pulled. Would you like to continue?&quot;</p></div>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <div style="font-weight:700;font-size:0.9rem;margin-bottom:8px;color:var(--accent-ink);">5) Credit Line Increase — Refer for More (Aumento adicional)</div>
+              <div class="bilingual-grid">
+                <div class="lang-pane es" data-lang-pane="es">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">ES · Español</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-bank-cli-request-m5-es">Copiar ES</button>
+                  </div>
+                  <div class="script-text" id="t2-bank-cli-request-m5-es"><p>Para solicitar un aumento del límite de crédito adicional, consultaremos su informe de crédito. ¿Desea continuar</p></div>
+                </div>
+                <div class="lang-pane en" data-lang-pane="en">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">EN · English</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-bank-cli-request-m5-en">Copiar EN</button>
+                  </div>
+                  <div class="script-text" id="t2-bank-cli-request-m5-en"><p>To request an additional credit limit increase, a credit bureau report will be pulled. Would you like to continue?</p></div>
+                </div>
+              </div>
+            </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-2-2">
+          <div class="section-divider">
+            <h2>2.2. Barclays (Cierre de cuenta)</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="barclays-cancellation">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Fraude, Cierre y Cambios</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Barclays — Credit Card Cancellation Disclosure</h3>
+                  <p class="scenario-when">Al cancelar una tarjeta de crédito Barclays (15 días para reabrir, destruir tarjetas, 6 meses acceso en línea, 7 años estados de cuenta).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-barclays-cancellation">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-barclays-cancellation-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-barclays-cancellation-es">
+              <p>Tenga en cuenta que, si hoy cierra su cuenta, tendrá hasta 15 días para volver a abrirla. Después de esos 15 días, cualquier cargo no presentado correspondiente a los últimos 60 días se cargará o ajustará a la cuenta según corresponda, pero la cuenta ya no podrá reabrirse.</p>
+<p>Por favor, destruya de inmediato todas las tarjetas de crédito y los cheques de conveniencia asociados con esta cuenta, ya que dejarán de ser válidos.</p>
+<p>Además, asegúrese de actualizar la información de su tarjeta con todos los comercios donde tenga pagos automáticos o suscripciones.</p>
+<p>También deberá actualizar la información de su tarjeta en sus carteras digitales y en cualquier sitio web donde tenga la tarjeta guardada para compras en línea.</p>
+<p>Podrá seguir accediendo a la información de su cuenta cerrada a través de la banca en línea durante seis meses.</p>
+<p>Si necesita copias de sus estados de cuenta, puede llamarnos para solicitarlas durante un período de hasta siete años.</p>
+<p>Tenga esto presente para cualquier necesidad futura relacionada con su historial de crédito.</p>
+<p>Su cuenta ha sido cerrada, Sr./Sra. <span class="var-slot">(Nombre)</span></p>
+<p>¿Hay algo más en lo que pueda ayudarle hoy?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-barclays-cancellation-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-barclays-cancellation-en">
+              <p>Please note that if you close your account today, you will have up to 15 days to reopen it. After those 15 days, any unpresented charges from the last 60 days will be posted or adjusted to the account as applicable, but the account can no longer be reopened.</p>
+<p>Please immediately destroy all credit cards and convenience checks associated with this account, as they will no longer be valid.</p>
+<p>Additionally, be sure to update your card information with any merchants where you have automatic payments or subscriptions.</p>
+<p>You should also update your card information in your digital wallets and on any websites where the card is saved for online purchases.</p>
+<p>You will continue to have access to your closed account information via online banking for six months.</p>
+<p>If you need copies of your account statements, you can call us to request them for up to seven years.</p>
+<p>Please keep this in mind for any future needs related to your credit history.</p>
+<p>Your account has been closed, Mr./Ms. <span class="var-slot">(Name)</span>.</p>
+<p>Is there anything else I can help you with today?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-2-3">
+          <div class="section-divider">
+            <h2>2.3. TD Bank (Autorización, Fraude y Pagos)</h2>
+            <span class="sec-tag">3 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="tdbank-confidencialidad">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">TD Bank — Confidencialidad y Permiso de Intérprete en la Línea</h3>
+                  <p class="scenario-when">Al inicio de llamadas con TD Bank para pedir permiso de continuar con intérprete en línea grabada.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-tdbank-confidencialidad">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-tdbank-confidencialidad-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-tdbank-confidencialidad-es">
+              <p>Para brindarle un mejor servicio es importante mencionar que durante esta llamada puede hablarse de información personal y financiera, Si bien esta es una línea grabada con fines de seguridad y calidad, El intérprete está obligado a la confidencialidad de acuerdo con las directrices y no se le permite grabar o hablar sobre esta información fuera de la llamada. ¿Tengo su permiso para continuar con un intérprete en la línea?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-tdbank-confidencialidad-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-tdbank-confidencialidad-en">
+              <p>Important to mention that during this call personal and financial information may be spoken about While this is been recorded line by for insurance and quality purposes, The interpreter is bound to confidentiality according to the guidelines and is not permitted to record or speak about this information out of the call. Do I have your permission to continue with an interpreter in the line?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="tdbank-fraude">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Fraude, Cierre y Cambios</span>
+                    <span class="phone-badge">📞 1-800-893-8554</span>
+                  </div>
+                  <h3 class="scenario-title">TD Bank — Cuenta Afectada por Fraude y Restricción</h3>
+                  <p class="scenario-when">Cuando una cuenta de TD Bank fue comprometida por fraude y se informa sobre cuenta de reemplazo y restricción a 30 días.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-tdbank-fraude">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-tdbank-fraude-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-tdbank-fraude-es">
+              <p>Esta cuenta ha sido afectada por fraude y ahora está restringida. Nosotros ampliamente recomendamos que mueva sus fondos y créditos previstos a una cuenta existente o a una nueva cuenta de remplazo designada si no tiene alguna otra cuenta existente. Si se designa una cuenta existente o una de reemplazo, el saldo de su cuenta impactada se aplicará a esta otra cuenta. Si no se toma ninguna acción, la cuenta será restringida de toda actividad durante 30 días calendario a partir de la fecha de hoy. Necesitará ingresar a una sucursal de banco TD con una identificación válida o llamar al grupo de resoluciones de fraude al 1 800 893 8554 para cerrar la cuenta. En caso de que una cuenta de remplazo no esté disponible, todos los ítems pendientes, con la excepción de pagos de facturas pendientes, no serán procesadas en la cuenta que permanecerá restringida de toda actividad ¿Entiende y está de acuerdo con los términos que le he leído?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-tdbank-fraude-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-tdbank-fraude-en">
+              <p>This account has been impacted by fraud and is now restricted. We highly recommend moving your funds and expected credits to an existing account or opening a new designated replacement account. If no other account exists, if an existing account or a new replacement account is designated, the balance from your impacted account will be applied to that account. If no action is taken the account will be restricted from all activity within 30 calendar days from today’s date. You will need to enter a TD bank store with valid identification or call the fraud resolution group at 1 800 893 8554 to close your account. In instances where a replacement account is not available, all outstanding items with the exception of pending bill payments will not be able to be processed in the account and will remain restricted from all activity. Do you understand and agree to the terms I’ve read to you?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="tdbank-payments">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Pagos y ACH</span>
+                    <span class="phone-badge">📞 1-800-955-9096</span>
+                  </div>
+                  <h3 class="scenario-title">TD Bank — Payments (Transferencia Electrónica Única)</h3>
+                  <p class="scenario-when">Al procesar un pago único electrónico en TD Bank.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-tdbank-payments">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-tdbank-payments-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-tdbank-payments-es">
+              <p>Autoriza realizar una transferencia única de fondos electrónicos desde la cuenta <span class="var-slot">_ _ _ _ _</span>, por importe de $ <span class="var-slot">_______</span> Hoy __ __ __. Si hay alguna pregunta llame al 1 800 955 9096. ¿Tengo su permiso para proceder?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-tdbank-payments-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-tdbank-payments-en">
+              <p>Do you authorize one time electronic fund transfer from account ending _ _ _ _, for the amount of $ <span class="var-slot">_______</span> Today __ __ __. If there&#x27;s any questions call 1 800 955 9096. Do I have your permission to proceed?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-2-4">
+          <div class="section-divider">
+            <h2>2.4. Old National Bank (Pago por teléfono)</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="old-national-bank-pago">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Pagos y ACH</span>
+                    <span class="phone-badge">📞 1-866-853-3277</span>
+                  </div>
+                  <h3 class="scenario-title">Old National Bank — Autorización de Transferencia por Teléfono</h3>
+                  <p class="scenario-when">Disclosure de autorización para transferencia única desde cuenta de cheques en Old National Bank.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-old-national-bank-pago">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-old-national-bank-pago-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-old-national-bank-pago-es">
+              <p>Voy a leerte la autorización (disclosure) para la transferencia por teléfono.</p>
+<p>Los registros de hoy indicarán que usted, NOMBRE, autorizó a Old National Bank a procesar una transferencia por única ocasión por la cantidad de <span class="var-slot">$$$$$</span>.</p>
+<p>La transferencia se registrará el FECHA o después de esa fecha, y se cargará a su cuenta de cheques terminada en <span class="var-slot">####</span>.</p>
+<p>Si tiene alguna pregunta relacionada con esta transferencia, puede comunicarse con nosotros al 1-866-853-3277 durante el horario habitual de atención.</p>
+<p>¿Autoriza esta transferencia?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-old-national-bank-pago-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-old-national-bank-pago-en">
+              <p>I&#x27;m going to read you the authorization (disclosure) for the transfer over the phone.</p>
+<p>Today&#x27;s records will show that you, <span class="var-slot">[NAME]</span>, authorized Old National Bank to process a one-time transfer in the amount of <span class="var-slot">$$$$$</span>.</p>
+<p>The transfer will be posted on or after <span class="var-slot">[DATE]</span>, and will be debited from your checking account ending in <span class="var-slot">####</span>.</p>
+<p>If you have any questions regarding this transfer, you can contact us at 1-866-853-3277 during regular business hours.</p>
+<p>Do you authorize this transfer?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-2-5">
+          <div class="section-divider">
+            <h2>2.5. Wells Fargo (Inicio de llamada y Pago telefónico)</h2>
+            <span class="sec-tag">2 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="wells-fargo-inicio">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Wells Fargo Home — Saludo, Grabación y Permiso de Intérprete LLS</h3>
+                  <p class="scenario-when">Apertura estándar de Wells Fargo cuando informan grabación y solicitan autorización para el intérprete de LanguageLine Solutions.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-wells-fargo-inicio">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-wells-fargo-inicio-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-wells-fargo-inicio-es">
+              <p>Mi nombre es <span class="var-slot">(nombre)</span>, del <span class="var-slot">(departamento)</span> de Wells Fargo. Le informo que esta llamada podría ser grabada, supervisada y analizada por Wells Fargo y sus proveedores de servicios. Para su comodidad y con su autorización, cuento con un intérprete en la línea, empleado de LanguageLine Solutions, que podrá ayudarnos el día de hoy. ¿Me da su permiso para proceder de esta manera?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-wells-fargo-inicio-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-wells-fargo-inicio-en">
+              <p>My name is <span class="var-slot">(name)</span> from Wells Fargo <span class="var-slot">(department)</span>, and this call may be recorded, monitored, analyzed by Wells Fargo and its service providers.</p>
+<p>For your convenience and with your permission, I have an interpreter on the other line who is an employee with LanguageLine Solutions who can assist us today. Do I have your permission to do so?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="wells-fargo-pago">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Pagos y ACH</span>
+                    <span class="phone-badge">📞 1-800-459-8451</span>
+                  </div>
+                  <h3 class="scenario-title">Wells Fargo Home — Pago Telefónico Único</h3>
+                  <p class="scenario-when">Autorización de pago electrónico único con Wells Fargo Bank, N.A. antes de generar el número de confirmación.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-wells-fargo-pago">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-wells-fargo-pago-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-wells-fargo-pago-es">
+              <p>Voy a leer un breve texto y, al finalizar, se generará un número de confirmación. Para confirmar: <span class="var-slot">(nombre del cliente)</span>, hoy <span class="var-slot">(fecha)</span>, usted autoriza a Wells Fargo Bank, N.A. a realizar un pago electrónico único por un importe de <span class="var-slot">$$$$</span>. Este pago se procesará el <span class="var-slot">(fecha)</span> desde su cuenta <span class="var-slot">(banco)</span> que termina en <span class="var-slot">####</span>. Si necesita modificar o cancelar este pago, por favor comuníquese con nosotros antes de la fecha programada para su procesamiento. Es posible que no podamos cancelar los pagos el mismo día en que están programados para procesarse; no obstante, llámenos al 1-800-459-8451 para modificar o cancelar este pago, o si tiene cualquier otra pregunta. ¿Puedo proceder con el pago??</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-wells-fargo-pago-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-wells-fargo-pago-en">
+              <p>I&#x27;m going to read a little script here, and then at the end it&#x27;ll create a confirmation number. So to confirm, <span class="var-slot">(name LEP)</span> on today, <span class="var-slot">(date)</span>. You are authorizing Wells Fargo Bank NA to set up a single One-time electronic payment in the amount of <span class="var-slot">$$$$</span>. This payment will be processed on <span class="var-slot">(date)</span> from your <span class="var-slot">(bank)</span> account ending in <span class="var-slot">####</span>. Now, if you need to modify or cancel this payment, Please contact us before the payment is scheduled to process. We may not be able to cancel payments on the day they are scheduled to process, but please call us at 1-800-459-8451 to modify or cancel this payment or for any other questions. May I proceed with the payment?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-2-6">
+          <div class="section-divider">
+            <h2>2.6. Credit Acceptance / CAC - Loan Servicing</h2>
+            <span class="sec-tag">2 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="cac-loan-servicing">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">3rd Party Vendor Authorization (CAC — Loan Servicing)</h3>
+                  <p class="scenario-when">Autorización obligatoria que dice el intérprete en llamadas de Credit Acceptance (Loan Servicing).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-cac-loan-servicing">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-cac-loan-servicing-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-cac-loan-servicing-es">
+              <p>Soy un proveedor de servicios y una tercera compañía que no está afiliada con la aceptación del crédito y que puede proporcionar servicios de traducción para esta llamada a usted o a una tercera persona autorizada. Si usted decide usar este servicio, la información sobre la cuenta incluyendo el estado de la misma serán compartidos conmigo. ¿Me autoriza usted participar en esta llamada como traductor en tercera persona?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-cac-loan-servicing-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-cac-loan-servicing-en">
+              <p>I am a 3rd party vendor who is not affiliated with credit acceptance that can provide translation services for this phone call to you or an authorized third party. If you elect to use that service, information about the account, including the status of the account, may be disclosed to me. Do you authorize me to participate in this call as a 3rd party translator?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="cac-repossession">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Fraude, Cierre y Cambios</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Credit Acceptance — Repossession, Redemption &amp; Remarketing</h3>
+                  <p class="scenario-when">Autorización de intérprete tercero en llamadas de embargo/recuperación (Repossession, Redemption &amp; Remarketing) de Credit Acceptance.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-cac-repossession">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-cac-repossession-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t2-cac-repossession-es">
+              <p>Soy intérprete y proporcionó servicios de interpretación para esta llamada a través de una empresa no afiliada con Credit Acceptance. Para utilizar este servicio, es posible que se me revele información sobre la cuenta, incluido el estado de la misma. ¿Autoriza usted que participe en esta llamada como intérprete de un tercero?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t2-cac-repossession-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t2-cac-repossession-en">
+              <p>I am an interpreter, and I am providing interpretation services for this call through a company not affiliated with Credit Acceptance. In order to use this service, information regarding the account—including its status—may be disclosed to me. Do you authorize me to participate in this call as a third-party interpreter?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-2-7">
+          <div class="section-divider">
+            <h2>2.7. Cobranza de Deudas (Debt Collection / Mini Miranda)</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="debt-collection-mini-miranda">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Legal y Derechos</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Cobranza General y Mini Miranda (FDCPA)</h3>
+                  <p class="scenario-when">Al inicio de cualquier llamada de cobranza de deudas (agencias de cobro o departamentos de colecciones).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t2-debt-collection-mini-miranda">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div style="margin-bottom:14px;">
+              <div style="font-weight:700;font-size:0.9rem;margin-bottom:8px;color:var(--accent-ink);">Collection (General)</div>
+              <div class="bilingual-grid">
+                <div class="lang-pane es" data-lang-pane="es">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">ES · Español</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-debt-collection-mini-miranda-m1-es">Copiar ES</button>
+                  </div>
+                  <div class="script-text" id="t2-debt-collection-mini-miranda-m1-es"><p>Por ley federal, soy un cobrador de deudas: intentaremos cobrar una deuda, y cualquier información obtenida será utilizada para ese propósito. Esta llamada esta siendo grabada</p></div>
+                </div>
+                <div class="lang-pane en" data-lang-pane="en">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">EN · English</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-debt-collection-mini-miranda-m1-en">Copiar EN</button>
+                  </div>
+                  <div class="script-text" id="t2-debt-collection-mini-miranda-m1-en"><p>For federal law, I’m a debt collector: we will be attempting to collect a debt, and any information obtained will be used for that purpose. This call is being recorded</p></div>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <div style="font-weight:700;font-size:0.9rem;margin-bottom:8px;color:var(--accent-ink);">Debt Collection (Mini Miranda)</div>
+              <div class="bilingual-grid">
+                <div class="lang-pane es" data-lang-pane="es">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">ES · Español</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-debt-collection-mini-miranda-m2-es">Copiar ES</button>
+                  </div>
+                  <div class="script-text" id="t2-debt-collection-mini-miranda-m2-es"><p>Éste es un intento de cobrar una deuda. Toda información que se obtenga se utilizará para tal fin.</p></div>
+                </div>
+                <div class="lang-pane en" data-lang-pane="en">
+                  <div class="lang-pane-head">
+                    <span class="lang-pill">EN · English</span>
+                    <button class="copy-mini" type="button" data-copy-target="#t2-debt-collection-mini-miranda-m2-en">Copiar EN</button>
+                  </div>
+                  <div class="script-text" id="t2-debt-collection-mini-miranda-m2-en"><p>This is an attempt to collect a debt and the information obtained will used for that purpose</p></div>
+                </div>
+              </div>
+            </div>
+              </div>
+            </article>
+        </section>
+
+      <nav class="topic-footer-nav" aria-label="Navegación entre temas">
+        
+        <a class="footer-nav-link" href="01-herramientas-protocolos.html">
+          <span class="footer-nav-dir">← Tema anterior</span>
+          <span class="footer-nav-title">1. Protocolos y Herramientas</span>
+        </a>
+        
+        <a class="footer-nav-link" href="03-telecom-tecnologia-vehiculos.html" style="text-align:right;">
+          <span class="footer-nav-dir">Siguiente tema →</span>
+          <span class="footer-nav-title">3. Telecom, Tech y Vehículos</span>
+        </a>
+      </nav>
+    </main>
+  </div>
+
+  
+  <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Búsqueda global de guiones">
+      <div class="search-modal-head">
+        <span aria-hidden="true">🔎</span>
+        <input id="search-modal-input" class="search-modal-input" type="search"
+               placeholder="Buscar guion, banco, estado, programa, teléfono (ej: TD Bank, SNAP, Miranda, 911, AT&amp;T)..." autocomplete="off">
+        <button class="icon-btn" id="search-modal-close" type="button">Esc</button>
+      </div>
+      <div class="search-results" id="search-modal-results"></div>
+    </div>
+  </div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

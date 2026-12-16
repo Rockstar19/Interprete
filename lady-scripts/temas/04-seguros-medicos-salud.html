@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4. Seguros Médicos y Salud — Lady Scripts</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body class="topic-theme-4" data-root="../" data-lang="both">
+  
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Menú de escenarios">☰ Escenarios</button>
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">LS</span>
+        <span>Lady Scripts</span>
+      </a>
+      <span class="breadcrumb-sep">/</span><span class="topbar-topic-title">4. Seguros Médicos y Salud</span>
+    </div>
+    <div class="topbar-controls">
+      <button class="search-trigger" type="button" data-open-search>
+        <span class="search-trigger-left"><span>🔎</span><span class="search-trigger-label">Buscar guion...</span></span>
+        <span class="kbd">/</span>
+      </button>
+      
+      <div class="seg-group" role="group" aria-label="Idioma visible">
+        <button class="seg-btn active" type="button" data-set-lang="both">ES + EN</button>
+        <button class="seg-btn" type="button" data-set-lang="es">ES</button>
+        <button class="seg-btn" type="button" data-set-lang="en">EN</button>
+      </div>
+      <button class="icon-btn" id="font-minus" type="button" title="Reducir tamaño de texto">A−</button>
+      <button class="icon-btn" id="font-plus" type="button" title="Aumentar tamaño de texto">A+</button>
+      <button class="icon-btn" id="theme-toggle" type="button">☾ Oscuro</button>
+    </div>
+  </header>
+
+  <nav class="topic-strip" aria-label="Temas de la biblioteca">
+  <a class="topic-pill " href="../index.html"><span class="topic-pill-num">⌂</span>Inicio</a>
+  <a class="topic-pill topic-theme-1 " href="../temas/01-herramientas-protocolos.html"><span class="topic-pill-num">1</span>Protocolos y Herramientas</a>
+  <a class="topic-pill topic-theme-2 " href="../temas/02-banca-credito-cobranza.html"><span class="topic-pill-num">2</span>Banca, Crédito y Cobranza</a>
+  <a class="topic-pill topic-theme-3 " href="../temas/03-telecom-tecnologia-vehiculos.html"><span class="topic-pill-num">3</span>Telecom, Tech y Vehículos</a>
+  <a class="topic-pill topic-theme-4 active" href="../temas/04-seguros-medicos-salud.html"><span class="topic-pill-num">4</span>Seguros Médicos y Salud</a>
+  <a class="topic-pill topic-theme-5 " href="../temas/05-seguros-auto-declaraciones.html"><span class="topic-pill-num">5</span>Seguros de Auto y Statements</a>
+  <a class="topic-pill topic-theme-6 " href="../temas/06-asistencia-social-educacion.html"><span class="topic-pill-num">6</span>Asistencia Social y Educación</a>
+  <a class="topic-pill topic-theme-7 " href="../temas/07-programas-por-estado.html"><span class="topic-pill-num">7</span>Programas por Estado</a>
+  <a class="topic-pill topic-theme-8 " href="../temas/08-legal-policial-correccional.html"><span class="topic-pill-num">8</span>Legal, 911 y Correccional</a>
+</nav>
+
+  <div class="page-shell">
+    <aside class="sidebar" id="topic-sidebar" aria-label="Escenarios del tema">
+      <div class="sidebar-heading">
+        <span>Escenarios (9)</span>
+        <a href="../index.html" style="font-size:0.74rem;text-transform:none;letter-spacing:0;">← Inicio</a>
+      </div>
+      <input id="sidebar-filter" class="sidebar-filter" type="search" placeholder="Filtrar en este tema..." autocomplete="off">
+      <ul class="sidebar-nav">
+        <li class="sidebar-group-title">4.1 Medicare y Planes DSNP</li><li><a class="sidebar-link" href="#medicare-dsnp">Tipos de Planes Medicare y Nombres de Planes DSNP Sales</a></li><li class="sidebar-group-title">4.2 Cigna / SIGNA Health Care (Permiso de llamada y Pagos)</li><li><a class="sidebar-link" href="#cigna-permiso-llamada">Cigna / SIGNA — Permiso de Llamada</a></li><li><a class="sidebar-link" href="#cigna-pagos">Cigna / SIGNA — Payments (Pago Único de Prima)</a></li><li class="sidebar-group-title">4.3 UnitedHealthcare (UHC - Kids / Community Plan)</li><li><a class="sidebar-link" href="#uhc-bienvenida">UHC — Llamada de Bienvenida y Verificación Inicial</a></li><li><a class="sidebar-link" href="#uhc-evaluacion-pediatrica">UHC — Evaluación Pediátrica Bilingüe (Cuestionario SI / NO)</a></li><li><a class="sidebar-link" href="#uhc-cierre-sociales">UHC — Hospitalizaciones, Preventivos, Determinantes Sociales y Cierre</a></li><li class="sidebar-group-title">4.4 BioPlus Specialty Pharmacy Services, Inc.</li><li><a class="sidebar-link" href="#bioplus-phi">BioPlus — Autorización de Divulgación de PHI</a></li><li class="sidebar-group-title">4.5 Center for Personalized Health Monitoring</li><li><a class="sidebar-link" href="#health-monitoring-alarma">Personal Response — Llamada por Alarma Médica Activada</a></li><li class="sidebar-group-title">4.6 Esquema de Vacunación y Notas Médicas</li><li><a class="sidebar-link" href="#vacunacion-notas-medicas">Esquema de Vacunación Pediátrico y Notas Médicas</a></li>
+      </ul>
+    </aside>
+
+    <main class="topic-main">
+      <div class="topic-banner">
+        <span class="topic-badge">Tema 4 de 8 · 6 secciones · 9 escenarios</span>
+        <h1>Seguros Médicos y Salud</h1>
+        <p>Medicare y planes DSNP, Cigna/SIGNA Health Care, entrevista completa de bienvenida UnitedHealthcare Kids (UHC), BioPlus PHI, Personal Health Monitoring y esquema de vacunación.</p>
+      </div>
+
+      
+        <section id="sec-4-1">
+          <div class="section-divider">
+            <h2>4.1. Medicare y Planes DSNP</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="medicare-dsnp">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Portales y Referencias</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Tipos de Planes Medicare y Nombres de Planes DSNP Sales</h3>
+                  <p class="scenario-when">Referencia rápida durante llamadas de seguros médicos Medicare / Medicaid Dual Special Needs Plans.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t4-medicare-dsnp">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div>
+            <div style="font-weight:700;font-size:0.86rem;margin-bottom:8px;color:var(--accent-ink);">Tipos de planes Medicare</div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Sigla</th><th>Descripción</th></tr></thead>
+                <tbody><tr><td><strong>HMO</strong></td><td>Planes de la Organización para el mantenimiento de la salud</td></tr><tr><td><strong>HMOPOS</strong></td><td>Planes HMO con opción a punto de servicio</td></tr><tr><td><strong>MSA</strong></td><td>Planes Medicare para cuentas de ahorros médicos</td></tr><tr><td><strong>PPO</strong></td><td>Planes de la organización de proveedor preferido</td></tr><tr><td><strong>PFFS</strong></td><td>Planes de pago por servicio</td></tr><tr><td><strong>SNP</strong></td><td>Planes para necesidades especiales</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="lang-pane neutral">
+            <div class="lang-pane-head"><span class="lang-pill">DSNP Sales: Plan Names</span></div>
+            <div class="script-text"><ul><li><strong>CareSource MyCare Ohio Medicare Medicaid Plan</strong></li><li><strong>HAP Empowered Michigan Health Link Medicare Medicaid Plan</strong></li><li><strong>CareSource Dual Advantage Medicare Medicaid Plan</strong></li></ul></div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-4-2">
+          <div class="section-divider">
+            <h2>4.2. Cigna / SIGNA Health Care (Permiso de llamada y Pagos)</h2>
+            <span class="sec-tag">2 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="cigna-permiso-llamada">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Cigna / SIGNA — Permiso de Llamada</h3>
+                  <p class="scenario-when">Confirmar autorización para devolver llamadas al número proporcionado.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t4-cigna-permiso-llamada">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t4-cigna-permiso-llamada-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t4-cigna-permiso-llamada-es">
+              <p>¿Le das permiso a signa para llamar a este número en caso de que sea necesario</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t4-cigna-permiso-llamada-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t4-cigna-permiso-llamada-en">
+              <p>Do you give permission to signa to call this number in case it&#x27;s necessary</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="cigna-pagos">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Pagos y ACH</span>
+                    <span class="phone-badge">📞 877-484-5967</span>
+                  </div>
+                  <h3 class="scenario-title">Cigna / SIGNA — Payments (Pago Único de Prima)</h3>
+                  <p class="scenario-when">Autorización de débito único de prima médica con ventana de cancelación de 4 días hábiles y reflejo en 24/48 horas.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t4-cigna-pagos">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t4-cigna-pagos-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t4-cigna-pagos-es">
+              <p>Hoy <span class="var-slot">_____</span> usted está programando un pago de una sola vez por $<span class="var-slot">________</span> por su cuenta de banco con terminación <span class="var-slot">_-_-_-_-</span>_</p>
+<p>1- ¿Autoriza a sigma health care 877 - 484 - 5967 iniciar un pago único de débito desde la póliza de prima de su cuenta bancaria</p>
+<p>- El pago no puede ser cancelado después de 4 días hábiles de horario, Para cancelar o hacer un cambio llame al servicio al cliente por lo menos 4 días hábiles.</p>
+<p>- Usted confirma que es el titular de la tarjeta y acepta que la prima de la póliza se deducirá de su cuenta de la póliza de pago Lea la póliza y el acuerdo</p>
+<p>2- ¿Está de acuerdo con los términos y condiciones para 1 pago electrónico</p>
+<p>¿Está de acuerdo en que este pago se realice a través de un tercero en nombre de sigma? 877 484 5967</p>
+<p>Para confirmar por favor diga SI.</p>
+<p>El pago se reflejará dentro de 24/48 horas</p>
+<p>Usted podría visitar Mysigna.com para comprobar si su historial de pagos.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t4-cigna-pagos-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t4-cigna-pagos-en">
+              <p>Today <span class="var-slot">____</span> you schedule 1 time payment for $<span class="var-slot">_______</span> to be debit your bank account with ending _-_-_-_</p>
+<p>1- Do you authorize sigma 877 - 484 - 5967 to initiate a one time debit payment from your bank account premium policy</p>
+<p>- The payment cannot be canceled after 4 business day de schedule, cancel change call customer service at least 4 back of the car</p>
+<p>- You confirm that you are the cardholder and agree policy premium it will be deductive from your payment policy account read policy and agreement</p>
+<p>2- Do you agree with the terms and conditions for 1 electronic payment</p>
+<p>Do you agree this payment to be produced a third vendor party on behalf sigma may be 877 484 5967</p>
+<p>To confirm please say YES.</p>
+<p>Payment would be reflected during 24/48 hrs</p>
+<p>You could visit Mysigna.com to check for you history payments</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-4-3">
+          <div class="section-divider">
+            <h2>4.3. UnitedHealthcare (UHC - Kids / Community Plan)</h2>
+            <span class="sec-tag">3 escenarios</span>
+          </div>
+          
+            <article class="scenario-card" id="uhc-bienvenida">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    <span class="phone-badge">📞 Tankcare: 855-259-0701</span>
+                  </div>
+                  <h3 class="scenario-title">UHC — Llamada de Bienvenida y Verificación Inicial</h3>
+                  <p class="scenario-when">Apertura de la llamada de bienvenida de UnitedHealthcare Community Plan para niños (confirmación de datos y pediatra).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t4-uhc-bienvenida">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t4-uhc-bienvenida-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t4-uhc-bienvenida-es">
+              <p>Esta es una llamada de bienvenida a Unitedhealthcare - Community plan, y para darle a conocer los beneficios disponibles para usted con este plan, después de hacer eso vamos a verificar sobre el pediatra preferido y también destacar los beneficios sobre el plan de la comunidad y al final si usted tiene alguna pregunta para mí, podríamos trabajar en eso.</p>
+<p>En HUC, la salud de su hijo es lo más importante para nosotros,</p>
+<p>¿Le importaría confirmar su hijo: Fecha de nacimiento / Dirección</p>
+<p>Si necesita actualizar la información llame a Tankcare al 855 2590701</p>
+<p>Tiene el niño otra cobertura médica además de Medicaid</p>
+<p>Para la evaluación, le haré la siguiente pregunta respondiendo SI/NO, si la pregunta no aplica para su hijo, hágamelo saber.</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t4-uhc-bienvenida-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t4-uhc-bienvenida-en">
+              <p>This is welcome call to United Healthcare - Community plan, and to let you know the benefits you available for you with this plan, after done that we are going to verify about the prefer pediatrician and also highlight the benefits about the community plan and at the end if you have any question for me, we could work on that.</p>
+<p>In HUC, your child&#x27;s health is the most important for us,</p>
+<p>Would you mind to confirm your child: Date of birth / Address</p>
+<p>If you need to update information call Tankcare at 855 2590701</p>
+<p>Does the child have another medical coverage besides Medicaid</p>
+<p>For the assessment, I will ask you the following question answering YES/NO, if the question does not apply for you kid, let me know.</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="uhc-evaluacion-pediatrica">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Entrevistas y Evaluaciones</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">UHC — Evaluación Pediátrica Bilingüe (Cuestionario SI / NO)</h3>
+                  <p class="scenario-when">Preguntas médicas y de desarrollo infantil del Community Plan (incluye casillas para ir marcando en vivo).</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t4-uhc-evaluacion-pediatrica">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        
+        <div data-checklist-group>
+          <div class="checklist-toolbar">
+            <span data-check-count>0 / 9 completadas</span>
+            <button class="action-btn" type="button" data-check-reset>↺ Reiniciar casillas</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th style="width:36px;">✓</th><th class="col-es">Español</th><th class="col-en">English</th></tr></thead>
+              <tbody><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Necesita el niño medicación o está tomando algún medicamento prescrito por un médico, aparte de vitaminas?</td><td class="col-en">Does the kid need medication or is taking any medication prescribed by a doctor, besides vitamins?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">En caso afirmativo, ¿lleva esta enfermedad más de 12 meses?</td><td class="col-en">If yes, Is this condition taking longer than 12 months?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Su hijo padece alguna enfermedad mental, educativa que necesite ser atendida por un orientador?</td><td class="col-en">Is your child suffering from any mental health condition, educational that needs to be seen by a counselor?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Está el niño limitado en sus capacidades en comparación con lo que pueden hacer la mayoría de los niños de su misma edad?</td><td class="col-en">Is the child limited in abilities compared to most children from the same age can do?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Tiene el niño necesidades especiales, como habla física u ocupacional?</td><td class="col-en">Is the child with special needs like physical, occupational speech?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Necesita el niño ayuda emocional, para su desarrollo o asesoramiento?</td><td class="col-en">Is the child needing emotional, development behavior, or counselor?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">Cualquier condición física como: Asma, Cáncer, Cerebral, Diabetes, VIH, Obesidad, Psicosis, Enfermedad mental, TDAH (HA), Ansiedad, Autismo, Bipolar - cambio de comportamiento, Depresión, Baja visión, Audición deficiente</td><td class="col-en">Any physical condition like: Asthma, Cancer, Cerebral, Diabetes, HIV, Obesity, Psychosis, Mental condition, ADHD (HA), Anxiety, Autism, Bipolar - behavior change, Depression, Vision low, Hearing low</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">¿Alguna discapacidad de aprendizaje?</td><td class="col-en">Any learning disabilities?</td></tr><tr class="check-row"><td style="width:36px;text-align:center;"><input class="check-box" type="checkbox" aria-label="Marcar pregunta"></td><td class="col-es">Si el niño tiene algún tipo de problema de salud, ¿dispone del equipo de asistencia sanitaria que necesita?</td><td class="col-en">If the child has any kind of health problems do you have Health care assistance equipment that the child requires?</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+              </div>
+            </article>
+            <article class="scenario-card" id="uhc-cierre-sociales">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Entrevistas y Evaluaciones</span>
+                    <span class="phone-badge">📞 Thankcare: 1-855-259-001</span>
+                  </div>
+                  <h3 class="scenario-title">UHC — Hospitalizaciones, Preventivos, Determinantes Sociales y Cierre</h3>
+                  <p class="scenario-when">Segunda parte de la llamada UHC: hospitalizaciones/ER, vacunas y chequeos, determinantes sociales, demografía (&gt;8 años) y recursos/transporte.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t4-uhc-cierre-sociales">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane en" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">Hospitalizaciones y emergencias (EN) · EN · English</span>
+                <button class="copy-mini" type="button" data-copy-target="#t4-uhc-cierre-sociales-b1">Copiar</button>
+              </div>
+              <div class="script-text" id="t4-uhc-cierre-sociales-b1"><p>During the past year how many time was the child hospitalized (0 times / 1-2 times / 3 or more times)</p>
+<p>Last 6 months, has the child visited the ER? (0 times / 1-2 times / 3 or more times)</p></div>
+            </div>
+
+            <div class="lang-pane en" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">Servicios preventivos y dentales (EN) · EN · English</span>
+                <button class="copy-mini" type="button" data-copy-target="#t4-uhc-cierre-sociales-b2">Copiar</button>
+              </div>
+              <div class="script-text" id="t4-uhc-cierre-sociales-b2"><p>Did the child receive any of these services in the last year? Yearly check-up, Up to date with childhood immunization, Received Covid vaccines last year, Eye clinic screening, Hearing test, Leg screening</p>
+<p>Any dental issues?</p></div>
+            </div>
+
+            <div class="lang-pane en" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">Determinantes sociales (EN) · EN · English</span>
+                <button class="copy-mini" type="button" data-copy-target="#t4-uhc-cierre-sociales-b3">Copiar</button>
+              </div>
+              <div class="script-text" id="t4-uhc-cierre-sociales-b3"><p>In the past year were you unavailable to provide to your child the following?: Clothing, Dipper, Food, Housing, Health care - medication, To use telephone, Transportation, Pay utilities (often)</p></div>
+            </div>
+
+            <div class="lang-pane en" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">Verificación y demografía (EN) · EN · English</span>
+                <button class="copy-mini" type="button" data-copy-target="#t4-uhc-cierre-sociales-b4">Copiar</button>
+              </div>
+              <div class="script-text" id="t4-uhc-cierre-sociales-b4"><p>*Verify pediatric information - keep in contact with the doctor</p>
+<p>Question for child over 8yo: What race is the child; Alaska native, American indian, Hawaiian native, Latin, Hispanic, Latin multirace, caucasian</p></div>
+            </div>
+
+            <div class="lang-pane en" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">Recursos y cierre UHC (EN) · EN · English</span>
+                <button class="copy-mini" type="button" data-copy-target="#t4-uhc-cierre-sociales-b5">Copiar</button>
+              </div>
+              <div class="script-text" id="t4-uhc-cierre-sociales-b5"><p>Visit website: myuhc.com/communityplan</p>
+<p>Thankcare # 1 855 259 001</p>
+<p>If you have any questions about symptoms or medication, you may call the nurse hotline, the phone # is at the back of your car, they will tell you if you need to set a doctor&#x27;s appointment or take the child to the ER. You have access to transportation services to go to your doctor&#x27;s appointment or to pick up your medication at the pharmacy. If the emergency is a life-threatening call 9</p></div>
+            </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-4-4">
+          <div class="section-divider">
+            <h2>4.4. BioPlus Specialty Pharmacy Services, Inc.</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="bioplus-phi">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Inicio y Protocolo</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">BioPlus — Autorización de Divulgación de PHI</h3>
+                  <p class="scenario-when">Farmacia especializada BioPlus solicitando autorización para compartir Información de Salud Protegida (PHI) con terceros/fabricantes.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t4-bioplus-phi">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="bilingual-grid">
+          <div class="lang-pane es" data-lang-pane="es">
+            <div class="lang-pane-head">
+              <span class="lang-pill">ES · Español</span>
+              <button class="copy-mini" type="button" data-copy-target="#t4-bioplus-phi-es">Copiar ES</button>
+            </div>
+            <div class="script-text" id="t4-bioplus-phi-es">
+              <p>Como su farmacia dispensadora, BioPlus cuenta con su autorización para usar y divulgar su Información de Salud Protegida (PHI, por sus siglas en inglés) a terceros, como el fabricante del medicamento u otros proveedores de atención médica, con el fin de coordinar sus tratamientos y obtener el pago por los medicamentos y los servicios que usted recibe. ¿Está de acuerdo?</p>
+            </div>
+          </div>
+          <div class="lang-pane en" data-lang-pane="en">
+            <div class="lang-pane-head">
+              <span class="lang-pill">EN · English</span>
+              <button class="copy-mini" type="button" data-copy-target="#t4-bioplus-phi-en">Copiar EN</button>
+            </div>
+            <div class="script-text" id="t4-bioplus-phi-en">
+              <p>As your dispensing pharmacy, BioPlus has your authorization to use and disclose your PHI to third parties, such as the drug manufacturer or other healthcare providers, in order to coordinate your treatment and obtain payment for the medications and services you receive. Do you agree?</p>
+            </div>
+          </div>
+        </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-4-5">
+          <div class="section-divider">
+            <h2>4.5. Center for Personalized Health Monitoring</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="health-monitoring-alarma">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Legal y Emergencias</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Personal Response — Llamada por Alarma Médica Activada</h3>
+                  <p class="scenario-when">Cuando se activa el botón de alerta médica personal y el centro de monitoreo verifica si el paciente requiere EMS.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t4-health-monitoring-alarma">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+            <div class="lang-pane es" style="margin-bottom:12px;">
+              <div class="lang-pane-head">
+                <span class="lang-pill">Guion de respuesta inmediata (ES) · ES · Español</span>
+                <button class="copy-mini" type="button" data-copy-target="#t4-health-monitoring-alarma-b1">Copiar</button>
+              </div>
+              <div class="script-text" id="t4-health-monitoring-alarma-b1"><p>Esta es una llamada del “Monitoring Center”, para “Personal response” (Centro de monitoreo de respuesta personal) en una línea grabada. Su alarma ha estado activada desde las <span class="var-slot">______</span> hoy el <span class="var-slot">________</span>. ¿Está todo bien? ¿Necesita EMS? (servicios de emergencia) Por favor, diga su nombre completo</p></div>
+            </div>
+              </div>
+            </article>
+        </section>
+        <section id="sec-4-6">
+          <div class="section-divider">
+            <h2>4.6. Esquema de Vacunación y Notas Médicas</h2>
+            <span class="sec-tag">1 escenario</span>
+          </div>
+          
+            <article class="scenario-card" id="vacunacion-notas-medicas">
+              <div class="scenario-head">
+                <div class="scenario-head-info">
+                  <div class="scenario-kicker">
+                    <span class="moment-badge">Portales y Referencias</span>
+                    
+                  </div>
+                  <h3 class="scenario-title">Esquema de Vacunación Pediátrico y Notas Médicas</h3>
+                  <p class="scenario-when">Referencia rápida en consultas pediátricas y revisión de cartillas de vacunación infantil (recién nacidos hasta 12 años) + nota de Hydrochlorothiazide.</p>
+                </div>
+                <div class="scenario-actions">
+                  <button class="action-btn" type="button" data-pin-id="t4-vacunacion-notas-medicas">☆ Fijar</button>
+                </div>
+              </div>
+              <div class="scenario-body">
+                
+        <div class="note-box" style="margin-top:0;margin-bottom:12px;">
+          <strong>Nota médica:</strong> Hydrochlorothiazide: treat hypertension and peripheral edema
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th style="width:220px;">Edad / Etapa</th><th>Vacunas</th></tr></thead>
+            <tbody><tr><td><strong>Recién nacidos (al nacer)</strong></td><td><ul style="margin:0;padding-left:18px;"><li>Hepatitis B vaccine (HepB)</li></ul></td></tr><tr><td><strong>2 meses</strong></td><td><ul style="margin:0;padding-left:18px;"><li>DTaP vaccine (Diphtheria, Tetanus, Pertussis)</li><li>IPV vaccine (Polio - Inactivated Poliovirus Vaccine)</li><li>Hib vaccine (Haemophilus influenzae type b)</li><li>PCV vaccine (Pneumococcal Conjugate Vaccine)</li><li>Rotavirus vaccine (RV)</li></ul></td></tr><tr><td><strong>4 meses (Segunda dosis de)</strong></td><td><ul style="margin:0;padding-left:18px;"><li>DTaP, IPV, Hib, PCV, Rotavirus</li></ul></td></tr><tr><td><strong>6 meses</strong></td><td><ul style="margin:0;padding-left:18px;"><li>Tercera dosis de DTaP</li><li>IPV (a veces)</li><li>Hepatitis B (depende del esquema)</li><li>PCV</li><li>Influenza vaccine (primera dosis anual contra la gripe)</li></ul></td></tr><tr><td><strong>12 a 18 meses</strong></td><td><ul style="margin:0;padding-left:18px;"><li>MMR vaccine (Measles, Mumps, Rubella - Sarampión, Paperas, Rubéola)</li><li>Varicella vaccine (Varicela)</li><li>Refuerzos de: Hib, PCV</li><li>Segunda dosis de Hepatitis A vaccine (HepA) (se da entre los 12-23 meses)</li></ul></td></tr><tr><td><strong>4 a 6 años (Refuerzo de)</strong></td><td><ul style="margin:0;padding-left:18px;"><li>DTaP, IPV, MMR, Varicella</li></ul></td></tr><tr><td><strong>11 a 12 años</strong></td><td><ul style="margin:0;padding-left:18px;"><li>Tdap vaccine (refuerzo de Tetanus, Diphtheria, Pertussis)</li><li>HPV vaccine (Virus del papiloma humano)</li><li>Meningococcal vaccine (contra meningitis)</li></ul></td></tr></tbody>
+          </table>
+        </div>
+        <div class="note-box"><strong>Nota:</strong> Influenza vaccine se recomienda cada año desde los 6 meses en adelante.</div>
+              </div>
+            </article>
+        </section>
+
+      <nav class="topic-footer-nav" aria-label="Navegación entre temas">
+        
+        <a class="footer-nav-link" href="03-telecom-tecnologia-vehiculos.html">
+          <span class="footer-nav-dir">← Tema anterior</span>
+          <span class="footer-nav-title">3. Telecom, Tech y Vehículos</span>
+        </a>
+        
+        <a class="footer-nav-link" href="05-seguros-auto-declaraciones.html" style="text-align:right;">
+          <span class="footer-nav-dir">Siguiente tema →</span>
+          <span class="footer-nav-title">5. Seguros de Auto y Statements</span>
+        </a>
+      </nav>
+    </main>
+  </div>
+
+  
+  <div class="modal-backdrop" id="search-modal-backdrop" aria-hidden="true">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Búsqueda global de guiones">
+      <div class="search-modal-head">
+        <span aria-hidden="true">🔎</span>
+        <input id="search-modal-input" class="search-modal-input" type="search"
+               placeholder="Buscar guion, banco, estado, programa, teléfono (ej: TD Bank, SNAP, Miranda, 911, AT&amp;T)..." autocomplete="off">
+        <button class="icon-btn" id="search-modal-close" type="button">Esc</button>
+      </div>
+      <div class="search-results" id="search-modal-results"></div>
+    </div>
+  </div>
+
+  <script src="../assets/search-index.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
