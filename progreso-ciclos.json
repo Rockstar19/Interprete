@@ -6,7 +6,7 @@
   "metaTipo": "netoBOB",
   "tarifa": 0.12,
   "modo": "equitativo",
-  "diaRec": 3,
+  "diaRec": 5,
   "feeCripto": 1.5,
   "feeFijo": 0,
   "tasa": 11.91,
@@ -1037,14 +1037,14 @@
         "surgeMin": 0
       },
       {
-        "tipo": "auto",
-        "min": 0,
+        "tipo": "fijo",
+        "min": 9,
         "real": 0,
         "surge": "no",
         "surgeMin": 0
       },
       {
-        "tipo": "auto",
+        "tipo": "libre",
         "min": 0,
         "real": 0,
         "surge": "no",
