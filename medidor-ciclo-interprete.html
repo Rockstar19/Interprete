@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="css/estilo.css">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Medidor de ciclo 2026 — Interpretación remota</title>
+<title>Medidor de ciclo 2026–2027 — Interpretación remota</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
@@ -241,7 +241,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
 <header class="barra">
   <div class="barra-int">
     <div>
-      <p class="rotulo" style="margin:0 0 6px">Calendario de pagos 2026 · interpretación remota</p>
+      <p class="rotulo" style="margin:0 0 6px">Calendario de pagos 2026–2027 · interpretación remota</p>
       <h1>Medidor de <span>ciclo</span></h1>
     </div>
     <div class="sellos">
@@ -406,7 +406,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
     </div>
 
     <details class="cal">
-      <summary>Calendario de ciclos 2026 — 26 pagos · sábado a viernes · se cobra el viernes siguiente</summary>
+      <summary>Calendario de ciclos 2026–2027 — 53 pagos (26 en 2026 · 27 en 2027) · sábado a viernes · se cobra el viernes siguiente</summary>
       <div class="cal-cuerpo">
         <div class="tabla-env">
           <table>
@@ -455,7 +455,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
 </div>
 
 <footer>
-  El calendario replica el patrón de tu planilla de pagos: períodos de 14 días de sábado a viernes, con depósito el viernes siguiente al cierre (fin + 7 días). Los 26 pagos de 2026 van del 2 de enero al 18 de diciembre; el ciclo C27 cierra el 25 de diciembre y se cobra el 1 de enero de 2027. La comisión de retiro a USDT en Binance y la tasa de venta P2P varían según el horario y el volumen de anuncios disponibles en cada momento.
+  El calendario replica el patrón de tu planilla de pagos: períodos de 14 días de sábado a viernes, con depósito el viernes siguiente al cierre (fin + 7 días). Incluye los 26 pagos de 2026 (del 2 de enero al 18 de diciembre de 2026) y los 27 pagos de 2027 (del 1 de enero al 31 de diciembre de 2027, 53 ciclos en total). La comisión de retiro a USDT en Binance y la tasa de venta P2P varían según el horario y el volumen de anuncios disponibles en cada momento.
 </footer>
 
 <script>
@@ -467,15 +467,19 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
   var MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
   var N_CICLOS_SEM=13;
 
-  /* ---- calendario: sábado a viernes, pago = cierre + 7 días ---- */
+  /* ---- calendario: sábado a viernes, pago = cierre + 7 días (26 pagos en 2026 + 27 pagos en 2027) ---- */
   var CICLOS=(function(){
-    var base=new Date(2025,11,13), out=[];
-    for(var i=0;i<27;i++){
+    var base=new Date(2025,11,13), out=[], porSem={};
+    for(var i=0;i<53;i++){
       var ini=new Date(base.getFullYear(),base.getMonth(),base.getDate()+i*14);
       var fin=new Date(ini.getFullYear(),ini.getMonth(),ini.getDate()+13);
       var pago=new Date(fin.getFullYear(),fin.getMonth(),fin.getDate()+7);
-      out.push({n:i+1,ini:ini,fin:fin,pago:pago,sem:(i<13?1:2)});
+      var anio=pago.getFullYear(), sem=(pago.getMonth()<6?1:2);
+      var claveSem=anio+'-S'+sem;
+      porSem[claveSem]=(porSem[claveSem]||0)+1;
+      out.push({n:i+1,ini:ini,fin:fin,pago:pago,anio:anio,sem:sem,posSem:porSem[claveSem],totalSem:0});
     }
+    out.forEach(function(c){ c.totalSem=porSem[c.anio+'-S'+c.sem]; });
     return out;
   })();
 
@@ -565,9 +569,11 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
 
   /* ---- motor ---- */
   function calcularPlan(idxCiclo){
-    var E=estados(idxCiclo);
+    var idx=Math.min(CICLOS.length-1,Math.max(0,idxCiclo===undefined?st.ciclo:idxCiclo));
+    var cPlan=CICLOS[idx];
+    var E=estados(idx);
     var factor=(1-st.feeCripto/100);
-    var divisor = st.metaModo==='semestre' ? N_CICLOS_SEM : 1;
+    var divisor = st.metaModo==='semestre' ? (cPlan.totalSem||N_CICLOS_SEM) : 1;
     var metaCiclo = st.metaMonto/divisor;
     var bruto;
     if(st.metaTipo==='bruto')        bruto=metaCiclo;
@@ -638,12 +644,23 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
   /* ---- construcción ---- */
   function construirSelector(){
     el.selCiclo.innerHTML='';
+    var grupos={}, orden=[];
     CICLOS.forEach(function(c,i){
-      var o=document.createElement('option');
-      o.value=i;
-      o.textContent='C'+String(c.n).padStart(2,'0')+' · '+c.ini.getDate()+' '+MESES[c.ini.getMonth()].slice(0,3)+
-                    ' → '+c.fin.getDate()+' '+MESES[c.fin.getMonth()].slice(0,3);
-      el.selCiclo.appendChild(o);
+      if(!grupos[c.anio]){ grupos[c.anio]=[]; orden.push(c.anio); }
+      grupos[c.anio].push({c:c,i:i});
+    });
+    orden.forEach(function(anio){
+      var lista=grupos[anio];
+      var og=document.createElement('optgroup');
+      og.label=anio+' ('+lista.length+' pagos)';
+      lista.forEach(function(item){
+        var c=item.c, o=document.createElement('option');
+        o.value=item.i;
+        o.textContent='C'+String(c.n).padStart(2,'0')+' · '+c.ini.getDate()+' '+MESES[c.ini.getMonth()].slice(0,3)+
+                      ' → '+c.fin.getDate()+' '+MESES[c.fin.getMonth()].slice(0,3)+' ('+c.anio+')';
+        og.appendChild(o);
+      });
+      el.selCiclo.appendChild(og);
     });
   }
 
@@ -656,7 +673,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
       var cls = (i===st.ciclo)?'c-activo':(c.fin.getTime()<h?'c-pasado':'');
       tr.className=cls;
       tr.innerHTML='<td>C'+String(c.n).padStart(2,'0')+'</td><td>'+fCorta(c.ini)+'</td><td>'+fCorta(c.fin)+
-        '</td><td>'+fCorta(c.pago)+' '+c.pago.getFullYear()+'</td><td>S'+c.sem+'</td><td><span class="chip">'+estado+'</span></td>';
+        '</td><td>'+fCorta(c.pago)+' '+c.pago.getFullYear()+'</td><td>S'+c.sem+' '+c.anio+'</td><td><span class="chip">'+estado+'</span></td>';
       tr.addEventListener('click',function(){ st.ciclo=i; el.selCiclo.value=i; construir(); refrescar(); });
       el.calCuerpo.appendChild(tr);
     });
@@ -743,7 +760,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
       var o=document.createElement('option');
       o.value=m;
       o.textContent='C'+String(c1.n).padStart(2,'0')+(par.length>1?'–C'+String(cN.n).padStart(2,'0'):'')+
-        ' · '+c1.ini.getDate()+' '+MESES[c1.ini.getMonth()].slice(0,3)+' → '+cN.fin.getDate()+' '+MESES[cN.fin.getMonth()].slice(0,3);
+        ' · '+c1.ini.getDate()+' '+MESES[c1.ini.getMonth()].slice(0,3)+' → '+cN.fin.getDate()+' '+MESES[cN.fin.getMonth()].slice(0,3)+' ('+cN.anio+')';
       el.selMes.appendChild(o);
     });
   }
@@ -756,7 +773,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
 
     var enCurso=mesEnCurso();
     el.notaMes.textContent = par.length<2
-      ? 'Este período cierra el año con un solo ciclo suelto (C'+String(CICLOS[par[0]].n).padStart(2,'0')+'), fuera de los 26 pagos regulares.'
+      ? 'Este período cierra el calendario con un solo ciclo suelto (C'+String(CICLOS[par[0]].n).padStart(2,'0')+'), el último pago de '+CICLOS[par[0]].anio+'.'
       : 'Agrupa dos ciclos consecutivos de 14 días — el equivalente a un mes de producción.'+
         (st.mes===enCurso?' Es el mes en curso.':'');
 
@@ -770,7 +787,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
       if(idx===st.ciclo) tr.className='c-activo';
       else if(c.fin.getTime()<h) tr.className='c-pasado';
       tr.innerHTML='<td>C'+String(c.n).padStart(2,'0')+'</td><td>'+fCorta(c.ini)+' → '+fCorta(c.fin)+
-        '</td><td>'+fCorta(c.pago)+'</td><td>'+DIAS+'</td><td>'+libres+'</td>'+
+        '</td><td>'+fCorta(c.pago)+' '+c.pago.getFullYear()+'</td><td>'+DIAS+'</td><td>'+libres+'</td>'+
         '<td>'+p.totalEfectivo.toLocaleString('es-BO')+'</td><td>'+hm(p.totalEfectivo)+'</td>'+
         '<td>'+nUSD(p.totalUsdEfectivo)+'</td><td>'+nBOB(p.bobEfectivo)+'</td>';
       tr.addEventListener('click',function(){ st.ciclo=idx; el.selCiclo.value=idx; construir(); refrescar(); });
@@ -789,15 +806,14 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
 
     /* cabecera */
     el.selloCiclo.textContent='C'+String(c.n).padStart(2,'0')+' · '+c.ini.getDate()+' '+MESES[c.ini.getMonth()]+
-      ' → '+c.fin.getDate()+' '+MESES[c.fin.getMonth()];
+      ' → '+c.fin.getDate()+' '+MESES[c.fin.getMonth()]+' '+c.fin.getFullYear();
     el.selloPago.textContent=fLarga(c.pago);
     el.selCiclo.value=st.ciclo;
     el.btnPrev.disabled=(st.ciclo<=0);
     el.btnNext.disabled=(st.ciclo>=CICLOS.length-1);
 
     var enCurso=cicloEnCurso();
-    var posSem=((st.ciclo%13)+1);
-    el.notaCiclo.textContent='Ciclo '+posSem+' de 13 del semestre '+c.sem+' de 2026.'+
+    el.notaCiclo.textContent='Ciclo '+c.posSem+' de '+c.totalSem+' del semestre '+c.sem+' de '+c.anio+'.'+
       (st.ciclo===enCurso?' Es el ciclo en curso.':(enCurso>=0?' El ciclo en curso es el C'+String(CICLOS[enCurso].n).padStart(2,'0')+'.':''));
 
     for(var mi=0;mi<MESES_REG.length;mi++){ if(MESES_REG[mi].indexOf(st.ciclo)>=0){ st.mes=mi; break; } }
@@ -872,7 +888,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
     el.unidadMonto.textContent = esBs?'Bs':'USD';
     el.notaMeta.textContent = st.metaModo==='ciclo'
       ? 'Meta de este ciclo: '+fmt(p.metaCiclo)+'.'
-      : 'El calendario 2026 tiene 26 pagos, 13 por semestre. A cada ciclo le tocan '+fmt(p.metaCiclo)+'.';
+      : 'El semestre '+c.sem+' de '+c.anio+' tiene '+c.totalSem+' pagos. A cada ciclo le tocan '+fmt(p.metaCiclo)+'.';
     el.notaTarifa.textContent='A '+nUSD(st.tarifa).replace('$ ','$')+' por minuto, una hora completa factura '+nUSD(st.tarifa*60)+'.';
     el.notaModo.textContent = st.modo==='equitativo'
       ? 'Los minutos que dejan los días libres se reparten en partes iguales entre todos los días automáticos.'
@@ -915,9 +931,9 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
        'F_{inicio}=13\\,\\text{dic}\\,2025+14(k-1);\\quad F_{cierre}=F_{inicio}+13;\\quad F_{pago}=F_{cierre}+7',
        'k es el número de ciclo. Todos empiezan sábado, cierran viernes y se cobran el viernes siguiente.'],
       ['Meta del ciclo según el horizonte elegido',
-       'M_ciclo = M_semestral / 13   |   M_ciclo = M_ciclo',
-       'M_{ciclo}=\\dfrac{M_{semestral}}{13}',
-       'En 2026 hay 26 fechas de pago, 13 por semestre.'],
+       'M_ciclo = M_semestral / N_sem   |   M_ciclo = M_ciclo',
+       'M_{ciclo}=\\dfrac{M_{semestral}}{N_{sem}}',
+       'En 2026 hay 26 fechas de pago (13 por semestre). En 2027 hay 27 fechas de pago (13 en el primer semestre y 14 en el segundo).'],
       ['Bruto a facturar según cómo expreses la meta',
        'B = M_ciclo   |   B = (M_ciclo + F) / (1−fc)   |   B = (M_ciclo/TC + F) / (1−fc)',
        'B=M_{ciclo}\\quad\\big|\\quad B=\\dfrac{M_{ciclo}+F}{1-f_c}\\quad\\big|\\quad B=\\dfrac{\\frac{M_{ciclo}}{TC}+F}{1-f_c}',
@@ -1221,7 +1237,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 50px;font-s
   el.btnHoy.addEventListener('click',function(){
     var i=cicloEnCurso();
     if(i>=0){ st.ciclo=i; construir(); refrescar(); }
-    else el.alerta.textContent='La fecha de hoy queda fuera del calendario 2026 cargado.';
+    else el.alerta.textContent='La fecha de hoy queda fuera del calendario 2026–2027 cargado.';
   });
   el.selMes.addEventListener('change',function(){ st.mes=Number(el.selMes.value)||0; refrescarMes(); });
   el.btnMesPrev.addEventListener('click',function(){ if(st.mes>0){ st.mes--; refrescarMes(); } });
