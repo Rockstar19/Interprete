@@ -1030,7 +1030,7 @@
         "surgeMin": 0
       },
       {
-        "tipo": "fijo",
+        "tipo": "libre",
         "min": 102,
         "real": 0,
         "surge": "no",
