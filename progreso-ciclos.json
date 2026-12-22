@@ -1030,15 +1030,15 @@
         "surgeMin": 0
       },
       {
-        "tipo": "libre",
-        "min": 0,
+        "tipo": "fijo",
+        "min": 102,
         "real": 0,
         "surge": "no",
         "surgeMin": 0
       },
       {
         "tipo": "fijo",
-        "min": 9,
+        "min": 10,
         "real": 0,
         "surge": "no",
         "surgeMin": 0
