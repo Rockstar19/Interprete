@@ -1145,7 +1145,7 @@
       },
       {
         "tipo": "fijo",
-        "min": 4,
+        "min": 244,
         "real": 0,
         "surge": "no",
         "surgeMin": 0
